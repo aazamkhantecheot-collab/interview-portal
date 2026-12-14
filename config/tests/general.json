@@ -1,0 +1,397 @@
+{
+  "role": "",
+  "title": "Online assessment",
+  "maxAttempts": 3,
+  "passPercent": 60,
+  "videoAfterSection": 1,
+  "thinkSeconds": 20,
+  "sections": [
+    {
+      "key": "general",
+      "name": "General questions",
+      "seconds": 10,
+      "count": 10
+    }
+  ],
+  "levels": [
+    {
+      "name": "Level 1",
+      "mcq": {
+        "general": [
+          {
+            "q": "A product costs ₹800 after a 20% discount. What was the original price?",
+            "options": [
+              "₹960",
+              "₹1000",
+              "₹1,040",
+              "₹900"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "If 6 people finish a task in 10 days, how many days will 4 people take (same speed)?",
+            "options": [
+              "12",
+              "15",
+              "18",
+              "20"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which of these is the best first response to an angry customer?",
+            "options": [
+              "Explain company policy",
+              "Transfer the call",
+              "Acknowledge their problem and listen",
+              "Offer a refund immediately"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Choose the correctly written sentence.",
+            "options": [
+              "He don't like meetings.",
+              "He doesn't likes meetings.",
+              "He doesn't like meetings.",
+              "He not like meetings."
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What comes next: 2, 6, 12, 20, 30, ?",
+            "options": [
+              "40",
+              "42",
+              "44",
+              "36"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You have 3 urgent tasks due today and can finish only 2. What should you do first?",
+            "options": [
+              "Do the easiest two",
+              "Tell your manager and agree on priorities",
+              "Work late without telling anyone",
+              "Skip lunch and try all three"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a spreadsheet, which function adds a range of cells?",
+            "options": [
+              "COUNT",
+              "SUM",
+              "ADD",
+              "TOTAL"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A train travels 180 km in 3 hours. What is its average speed?",
+            "options": [
+              "50 km/h",
+              "60 km/h",
+              "54 km/h",
+              "65 km/h"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is the most professional email subject line?",
+            "options": [
+              "hi",
+              "URGENT!!!!",
+              "Follow-up: Proposal for Q1 campaign",
+              "pls check"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "If all managers are employees and some employees are trainers, which is definitely true?",
+            "options": [
+              "All trainers are managers",
+              "Some managers are trainers",
+              "All managers are employees",
+              "No trainer is a manager"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself in a video of up to 2 minutes.",
+          "cover": [
+            "Who you are: your name, where you are from and your education",
+            "Your work experience: where you have worked, your role and for how long (if you are a fresher, your internships, projects or training)",
+            "The best thing you have done: a project, achievement or result you are proud of, and what exactly you did",
+            "Your key skills, and why you want this role"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Clear introduction: name, background and education",
+            "Work experience with role and duration (or internships/projects for freshers)",
+            "At least one concrete achievement or best work, with the candidate's own part in it",
+            "Relevant skills and a clear reason for wanting this role",
+            "Well organised and within 2 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 2 (harder)",
+      "mcq": {
+        "general": [
+          {
+            "q": "An item is marked 25% above cost and sold at a 10% discount. What is the profit?",
+            "options": [
+              "15%",
+              "12.5%",
+              "10%",
+              "13.5%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A can finish a job in 12 days and B in 18 days. Working together, how many days will they take?",
+            "options": [
+              "7.2 days",
+              "7.5 days",
+              "6.5 days",
+              "8 days"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What comes next: 3, 7, 15, 31, 63, ?",
+            "options": [
+              "125",
+              "127",
+              "126",
+              "129"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Choose the correct sentence.",
+            "options": [
+              "Neither the manager nor the employees was informed.",
+              "Neither the manager nor the employees were informed.",
+              "Neither the manager or the employees were informed.",
+              "Neither of the manager nor employees were informed."
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A customer complains publicly on social media about a late delivery. What is the best first step?",
+            "options": [
+              "Ignore it until they calm down",
+              "Apologise publicly and take the details to a private message",
+              "Argue with the facts in the comments",
+              "Delete the comment"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The average of 5 numbers is 24. After removing one number the average is 22. Which number was removed?",
+            "options": [
+              "30",
+              "32",
+              "34",
+              "28"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In Excel, which function finds a value in a table by looking up a key in its first column?",
+            "options": [
+              "COUNTIF",
+              "VLOOKUP",
+              "CONCAT",
+              "ROUND"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Some pens are books. All books are bags. Which is definitely true?",
+            "options": [
+              "All pens are bags",
+              "Some pens are bags",
+              "No pen is a bag",
+              "All bags are pens"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A 150 m long train passes a pole in 10 seconds. What is its speed?",
+            "options": [
+              "50 km/h",
+              "54 km/h",
+              "60 km/h",
+              "45 km/h"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A teammate keeps missing deadlines and it affects your work. What should you do first?",
+            "options": [
+              "Complain to the manager straight away",
+              "Talk to the teammate privately to understand the problem",
+              "Do their work yourself without saying anything",
+              "Stop sharing work with them"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself, and tell us about the hardest problem you have solved.",
+          "cover": [
+            "Who you are: your name, background and education",
+            "Your work experience (if you are a fresher, your internships, projects or training)",
+            "The hardest problem you faced at work or in your studies: what you did, step by step, and the result",
+            "Why you want this role"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Clear introduction: name, background and education",
+            "Work experience with role and duration (or internships/projects for freshers)",
+            "A real, specific hard problem with the candidate's own actions and a clear result",
+            "A clear reason for wanting this role",
+            "Well organised and within 2 minutes"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 3 (hardest)",
+      "mcq": {
+        "general": [
+          {
+            "q": "A price rises by 20% and then falls by 20%. What is the overall change?",
+            "options": [
+              "No change",
+              "4% decrease",
+              "4% increase",
+              "2% decrease"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Pipe A fills a tank in 6 hours and pipe B empties it in 9 hours. With both open, how long does an empty tank take to fill?",
+            "options": [
+              "15 hours",
+              "18 hours",
+              "12 hours",
+              "16 hours"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What comes next: 2, 3, 5, 9, 17, 33, ?",
+            "options": [
+              "63",
+              "65",
+              "66",
+              "64"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Choose the correct sentence.",
+            "options": [
+              "There were less mistakes in this report.",
+              "There were fewer mistakes in this report.",
+              "There was fewer mistakes in this report.",
+              "There were lesser mistakes in this report."
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A sum of money doubles in 5 years at simple interest. What is the yearly rate?",
+            "options": [
+              "10%",
+              "20%",
+              "25%",
+              "15%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "If CODE is written as DPEF, how is HIRE written?",
+            "options": [
+              "IJSF",
+              "GHQD",
+              "IJRF",
+              "JKSG"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Two numbers are in the ratio 3:5. If 9 is added to each, the ratio becomes 3:4. What is the larger number?",
+            "options": [
+              "15",
+              "25",
+              "20",
+              "10"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A client asks for a discount you are not allowed to give and threatens to go to a competitor. What is the best response?",
+            "options": [
+              "Give the discount to keep the client",
+              "Explain what you can offer within policy and take the request to your manager",
+              "Tell them to go to the competitor",
+              "Promise the discount and ask your manager later"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "No manager is lazy. Some employees are lazy. Which is definitely true?",
+            "options": [
+              "All employees are managers",
+              "Some employees are not managers",
+              "No employee is a manager",
+              "Some managers are lazy"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Task A takes 4 days. Task B takes 3 days and can start only after A. Task C takes 5 days and can run alongside A and B. What is the shortest time to finish all three?",
+            "options": [
+              "12 days",
+              "7 days",
+              "9 days",
+              "5 days"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself, and tell us about a mistake or failure and what you learned from it.",
+          "cover": [
+            "Who you are: your name, background and education",
+            "Your work experience (if you are a fresher, your internships, projects or training)",
+            "One real mistake or failure: what went wrong, what you did to fix it, and what you learned",
+            "Why you are a good fit for this role"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Clear introduction: name, background and education",
+            "Work experience with role and duration (or internships/projects for freshers)",
+            "An honest, specific mistake with what the candidate did about it",
+            "A clear lesson learned and how it changed their work",
+            "A clear reason they fit the role",
+            "Well organised and within 2 minutes"
+          ]
+        }
+      ]
+    }
+  ]
+}

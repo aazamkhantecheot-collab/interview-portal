@@ -1,0 +1,2493 @@
+{
+  "role": "Content Analyst",
+  "title": "Content Analyst assessment",
+  "maxAttempts": 3,
+  "passPercent": 60,
+  "videoAfterSection": 2,
+  "thinkSeconds": 20,
+  "sections": [
+    {
+      "key": "aptitude",
+      "name": "Aptitude and numbers",
+      "seconds": 45,
+      "count": 15
+    },
+    {
+      "key": "excel",
+      "name": "Excel and spreadsheets",
+      "seconds": 30,
+      "count": 20
+    },
+    {
+      "key": "finance",
+      "name": "Finance and company documents",
+      "seconds": 30,
+      "count": 20
+    },
+    {
+      "key": "quality",
+      "name": "Data quality and web research",
+      "seconds": 30,
+      "count": 20
+    }
+  ],
+  "levels": [
+    {
+      "name": "Level 1",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "Company X's revenue rose from $200 million to $230 million. What is the percentage increase?",
+            "options": [
+              "30%",
+              "15%",
+              "13%",
+              "23%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is 25% of 480?",
+            "options": [
+              "96",
+              "140",
+              "120",
+              "125"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "The ratio of analysts to reviewers in a team is 3:2. The team has 25 people. How many are analysts?",
+            "options": [
+              "15",
+              "10",
+              "12",
+              "18"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the average of 12, 15, 18, 21 and 24?",
+            "options": [
+              "17",
+              "19",
+              "18",
+              "20"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is the simple interest on $5,000 at 6% per year for 3 years?",
+            "options": [
+              "$300",
+              "$600",
+              "$955",
+              "$900"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Find the next number: 3, 6, 12, 24, ?",
+            "options": [
+              "48",
+              "36",
+              "30",
+              "42"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An analyst processes 40 documents per hour. How many documents can she process in 7.5 hours?",
+            "options": [
+              "300",
+              "280",
+              "320",
+              "275"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A share price falls from $80 to $60. What is the percentage decrease?",
+            "options": [
+              "20%",
+              "33.3%",
+              "30%",
+              "25%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Documents onboarded per quarter: Q1 = 120, Q2 = 150, Q3 = 135, Q4 = 195. What is the total for the year?",
+            "options": [
+              "590",
+              "610",
+              "620",
+              "600"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Documents onboarded: Mon 46, Tue 52, Wed 45, Thu 57. Which day's count is closest to the four-day average?",
+            "options": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a queue, Ana is ahead of Ben, Ben is ahead of Cara, and Dev is behind Cara. Who is last in the queue?",
+            "options": [
+              "Cara",
+              "Dev",
+              "Ben",
+              "Ana"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is 3/8 expressed as a percentage?",
+            "options": [
+              "38%",
+              "37.5%",
+              "35.5%",
+              "33.3%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a check, 15 out of 300 documents had errors. What is the error rate?",
+            "options": [
+              "4.5%",
+              "15%",
+              "5%",
+              "3%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Find the next number: 5, 9, 13, 17, ?",
+            "options": [
+              "22",
+              "19",
+              "21",
+              "23"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team clears 1,200 alerts in 5 days at a steady rate. How many alerts does it clear per day?",
+            "options": [
+              "240",
+              "220",
+              "250",
+              "260"
+            ],
+            "answer": 0
+          }
+        ],
+        "excel": [
+          {
+            "q": "Which function adds up a range of numbers?",
+            "options": [
+              "SUM",
+              "COUNT",
+              "ADD",
+              "TOTAL"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A1:A5 contains 4, \"abc\", 7, (blank), 10. What does =COUNT(A1:A5) return?",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "21"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which symbol makes a cell reference absolute, as in A1 becoming fixed when copied?",
+            "options": [
+              "#",
+              "$",
+              "&",
+              "@"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does =LEN(\"Report\") return?",
+            "options": [
+              "5",
+              "7",
+              "Report",
+              "6"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which function turns \"company x\" into \"Company X\"?",
+            "options": [
+              "PROPER",
+              "UPPER",
+              "TRIM",
+              "CAPITAL"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does =LEFT(\"Quarterly\",3) return?",
+            "options": [
+              "Qua",
+              "rly",
+              "Q3",
+              "Quar"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which feature summarises a large table by category using drag-and-drop fields?",
+            "options": [
+              "Data validation",
+              "Freeze panes",
+              "Flash fill",
+              "Pivot table"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does =AVERAGE(10,20,30,40) return?",
+            "options": [
+              "25",
+              "100",
+              "20",
+              "30"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You want the header row to stay visible while scrolling down a long sheet. Which feature do you use?",
+            "options": [
+              "Wrap Text",
+              "Merge & Center",
+              "Split Text",
+              "Freeze Panes"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A1 = \"Annual\" and B1 = \"Report\". What does =A1&\" \"&B1 return?",
+            "options": [
+              "AnnualReport",
+              "Annual&Report",
+              "Annual Report",
+              "A1 B1"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which function counts the cells in a range that meet one condition?",
+            "options": [
+              "COUNTA",
+              "SUMIF",
+              "COUNTIF",
+              "COUNTBLANK"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "B2 contains 100. What does =IF(B2>100,\"High\",\"Low\") return?",
+            "options": [
+              "High",
+              "Low",
+              "TRUE",
+              "100"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which keyboard shortcut copies the selected cells in Excel on Windows?",
+            "options": [
+              "Ctrl+X",
+              "Ctrl+V",
+              "Ctrl+P",
+              "Ctrl+C"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which Excel tool deletes repeated rows from a list in one step?",
+            "options": [
+              "Text to Columns",
+              "Goal Seek",
+              "Group",
+              "Remove Duplicates"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In =VLOOKUP(E2, A2:C50, 3, FALSE), what does FALSE tell Excel to do?",
+            "options": [
+              "Find the closest approximate match",
+              "Return a value from the 3rd row",
+              "Find an exact match only",
+              "Ignore blank cells in the range"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "B1 contains =A1*2. You copy B1 down to B2. What formula is in B2?",
+            "options": [
+              "=A1*2",
+              "=A2*2",
+              "=B1*2",
+              "=A2*3"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which feature limits a cell to a dropdown list of allowed values?",
+            "options": [
+              "Data Validation",
+              "Conditional Formatting",
+              "AutoFilter",
+              "Protect Sheet"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which error does Excel show when a formula divides a number by zero?",
+            "options": [
+              "#N/A",
+              "#VALUE!",
+              "#DIV/0!",
+              "#REF!"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does the COUNTA function count?",
+            "options": [
+              "Only cells containing numbers",
+              "Only blank cells",
+              "Cells that are not empty",
+              "Only cells containing text"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which feature can automatically colour every cell above a set threshold?",
+            "options": [
+              "Data Validation",
+              "Conditional Formatting",
+              "Sort",
+              "Freeze Panes"
+            ],
+            "answer": 1
+          }
+        ],
+        "finance": [
+          {
+            "q": "Which financial statement shows a company's revenue and expenses over a period?",
+            "options": [
+              "Income statement",
+              "Balance sheet",
+              "Cash flow statement",
+              "Statement of shareholders' equity"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which equation is the basic balance sheet equation?",
+            "options": [
+              "Assets = Revenue - Expenses",
+              "Equity = Assets + Liabilities",
+              "Liabilities = Assets + Equity",
+              "Assets = Liabilities + Equity"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is net profit?",
+            "options": [
+              "Total sales for the period",
+              "Revenue minus all expenses",
+              "Total assets minus total liabilities",
+              "Cash in the bank at year-end"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does EPS stand for?",
+            "options": [
+              "Equity per share",
+              "Expenses per sale",
+              "Earnings per share",
+              "Earnings per sector"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A company's financial year runs from April to March. What is this an example of?",
+            "options": [
+              "A fiscal year that differs from the calendar year",
+              "A leap year",
+              "A calendar year",
+              "A rolling twelve-month period used only for forecasts"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In US filings, which form is the annual report filed with the securities regulator?",
+            "options": [
+              "10-K",
+              "10-Q",
+              "8-K",
+              "S-1"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does a company's annual report usually contain?",
+            "options": [
+              "Only the share price history and trading volumes for the year",
+              "Only the year's press releases",
+              "Audited financial statements and management commentary",
+              "Daily stock trading data"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is an earnings call transcript?",
+            "options": [
+              "The auditor's formal written opinion on the year's financial accounts",
+              "A list of the company's shareholders",
+              "A written record of management's results call with analysts",
+              "A notice of a regulatory fine"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does IPO mean?",
+            "options": [
+              "A company's annual general meeting",
+              "A company selling its shares to the public for the first time",
+              "Two listed companies merging into one larger company on the exchange",
+              "A company repaying all of its debt"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is a dividend?",
+            "options": [
+              "Interest paid by the company to its bank",
+              "Tax paid to the government",
+              "A bonus paid to employees",
+              "A payment of profits to shareholders"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "How is market capitalisation calculated?",
+            "options": [
+              "Revenue x net profit margin",
+              "Share price x shares outstanding",
+              "Total assets - total liabilities",
+              "Share price x daily trading volume"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Who usually issues a company press release?",
+            "options": [
+              "The stock exchange only",
+              "A competitor",
+              "The company itself",
+              "The company's external auditor"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does an investor presentation typically contain?",
+            "options": [
+              "Full audited accounts with every note and the auditor's report",
+              "Employee payroll records",
+              "Slides summarising strategy, results and outlook",
+              "The company's tax returns"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which statement shows cash from operating, investing and financing activities?",
+            "options": [
+              "Income statement",
+              "Cash flow statement",
+              "Balance sheet",
+              "Auditor's report"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a calendar year, which months does Q3 cover?",
+            "options": [
+              "April to June",
+              "October to December",
+              "June to August",
+              "July to September"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is a stock exchange?",
+            "options": [
+              "A government body that collects taxes on company profits and dividends",
+              "A bank that lends money to companies",
+              "A credit rating agency",
+              "A marketplace where company shares are listed and traded"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the main role of a securities regulator?",
+            "options": [
+              "Protecting investors and enforcing disclosure rules",
+              "Setting each company's dividend",
+              "Auditing every company's accounts",
+              "Fixing share prices each day"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Revenue is often called which of the following?",
+            "options": [
+              "The bottom line",
+              "Net worth",
+              "Book value",
+              "The top line"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What are liabilities?",
+            "options": [
+              "Resources the company owns",
+              "Amounts a company owes to others",
+              "The owners' share of the company",
+              "Cash received from customers"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Quarterly results report a company's performance over what length of period?",
+            "options": [
+              "Three months",
+              "One month",
+              "Six months",
+              "Twelve months"
+            ],
+            "answer": 0
+          }
+        ],
+        "quality": [
+          {
+            "q": "Which is the most reliable source for Company X's annual report?",
+            "options": [
+              "A personal finance blog",
+              "Company X's investor relations website",
+              "A social media post",
+              "An online stock forum"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which search operator limits results to a single website?",
+            "options": [
+              "filetype:",
+              "link:",
+              "site:",
+              "define:"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which search query returns only PDF files?",
+            "options": [
+              "annual report site:pdf",
+              "annual report filetype:pdf",
+              "annual report \"pdf\"",
+              "annual report format=pdf"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does putting a phrase in double quotes do in most search engines?",
+            "options": [
+              "Excludes that phrase from results",
+              "Searches only page titles",
+              "Searches for that exact phrase",
+              "Searches only news sites"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two records have the same company, title, date and file. What are they?",
+            "options": [
+              "Variants",
+              "Translations",
+              "Duplicates",
+              "Amendments"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A record shows the date 31/02/2024. What is wrong with it?",
+            "options": [
+              "It is valid in DD/MM/YYYY format",
+              "It is valid in MM/DD/YYYY format",
+              "Nothing, 2024 is a leap year",
+              "February never has 31 days"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which is the ISO 8601 date format?",
+            "options": [
+              "YYYY-MM-DD",
+              "DD-MM-YYYY",
+              "MM/DD/YYYY",
+              "DD.MM.YY"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A document is titled \"Q2 2024 Earnings Call Transcript\". Which document type should it be tagged as?",
+            "options": [
+              "Transcript",
+              "Annual report",
+              "Press release",
+              "Regulatory filing"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does an HTTP 404 error mean?",
+            "options": [
+              "The server is overloaded",
+              "The page was not found",
+              "Access was granted",
+              "The page has moved permanently"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does a website's robots.txt file tell crawlers?",
+            "options": [
+              "The site's list of user passwords",
+              "Which parts of the site they may or may not access",
+              "How fast each page loads",
+              "Who owns the copyright for each page and file on the site"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is an RSS feed?",
+            "options": [
+              "A feed listing a site's latest updates",
+              "A type of computer virus",
+              "A PDF viewer",
+              "A spreadsheet file format"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does the .pdf file extension stand for?",
+            "options": [
+              "Public Data File",
+              "Printed Document Folder",
+              "Portable Document Format",
+              "Page Display Format"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is HTML?",
+            "options": [
+              "A method of compressing PDFs",
+              "A type of database",
+              "A protocol used to send and receive email messages",
+              "The markup language web pages are written in"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "On a news website, what does pagination mean?",
+            "options": [
+              "Content is split across numbered pages",
+              "Content is offered in several languages",
+              "Pages load very slowly",
+              "Pages are hidden behind a login"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A crawl job keeps failing and you cannot fix it yourself. What should you do?",
+            "options": [
+              "Raise a ticket with details and escalate to the right team",
+              "Ignore it until someone else notices",
+              "Delete the crawl job",
+              "Quietly recreate the same job under a new name and hope it runs"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Row: Company \"Alpha Ltd\", Document \"Annual Report 2023\", Date \"2024-03-15\", Pages \"-12\". Which field has an error?",
+            "options": [
+              "Date",
+              "Company",
+              "Pages",
+              "Document"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What should a good support ticket include?",
+            "options": [
+              "Only the words \"crawl broken\"",
+              "Your opinion of the other team",
+              "Only a forwarded copy of the whole unedited email thread",
+              "Summary, URL, examples, and expected vs actual result"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which URL is most likely Company X's official investor relations page?",
+            "options": [
+              "https://companyx-share-tips.blogspot.com",
+              "https://forum.stocktalk.net/companyx",
+              "https://free-report-downloads.xyz/companyx",
+              "https://investors.companyx.com"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which tag best fits the headline \"Company X announces appointment of new CEO\"?",
+            "options": [
+              "Earnings call transcript",
+              "Press release - management change",
+              "Annual report",
+              "Quarterly results"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You have four tasks. Which should you do first?",
+            "options": [
+              "Reformat an old internal log so it looks tidier for next month",
+              "Rename your personal folders",
+              "Read an industry newsletter",
+              "Fix a client's missing earnings release due today"
+            ],
+            "answer": 3
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and tell us about the piece of work you are most proud of. Explain how it relates to a Content Analyst role, where accuracy, research and organisation matter.",
+          "cover": [
+            "Your background: education and any work or internship experience",
+            "The work you are most proud of and your specific role in it",
+            "The result and how you checked it was accurate",
+            "Why this makes you a good fit for content operations"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a clear, structured introduction covering education and relevant experience",
+            "Describes one specific piece of work rather than general claims",
+            "Explains their own actions, not only what the team did",
+            "Mentions a concrete outcome or evidence of quality (accuracy, deadlines met, feedback)",
+            "Links the example to role skills such as research, Excel, attention to detail or documentation",
+            "Speaks clearly and stays within the time"
+          ]
+        },
+        {
+          "q": "A client says that Company X's latest investor presentation is missing from our content platform. How would you investigate and resolve this?",
+          "cover": [
+            "How you confirm the document really exists and when it was published",
+            "Where you would look first, and which sources you trust",
+            "How you would check why it was not collected",
+            "How you would fix it and update the client"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "First confirms the presentation exists on the company's official investor relations page and notes its publication date",
+            "Searches the platform properly (company name variants, document type, date range) to rule out a mis-tag or wrong date rather than a true gap",
+            "Checks the crawl or source setup for that company: last run, errors, alerts, URL or layout changes",
+            "Onboards the document manually if allowed, or raises a ticket with URL, screenshots and details",
+            "Updates the client with what happened and when it will be fixed",
+            "Mentions preventing recurrence, e.g. fixing the crawl job or adding a check"
+          ]
+        },
+        {
+          "q": "How would you find and verify Company X's revenue for the most recent quarter? Which sources would you trust most, and why?",
+          "cover": [
+            "Where you would start your search",
+            "How you rank sources by reliability",
+            "How you make sure you have the right period and figure",
+            "What you would do if two sources disagree"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Starts from primary sources: the company's results press release, quarterly filing or investor relations page",
+            "Ranks regulator filings and company documents above aggregators, news articles and blogs",
+            "Checks the correct quarter, noting fiscal year versus calendar year differences",
+            "Checks units and currency (thousands vs millions) and whether the figure is reported or adjusted",
+            "Cross-checks with a second source and, if they disagree, trusts the official filing and notes the difference",
+            "Records the source link and date for traceability"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 2 (harder)",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "Revenue grew 20% in Year 1 and 10% in Year 2. What is the total growth over the two years?",
+            "options": [
+              "30%",
+              "31%",
+              "32%",
+              "22%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Company X earned net profit of $45 million on revenue of $300 million. What is its net profit margin?",
+            "options": [
+              "15%",
+              "12%",
+              "18%",
+              "6.7%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "$10,000 is invested at 10% per year, compounded annually. What is the amount after 2 years?",
+            "options": [
+              "$12,100",
+              "$12,000",
+              "$11,000",
+              "$12,210"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A price rises by 25%. By what percentage must it fall to return to the original price?",
+            "options": [
+              "25%",
+              "20%",
+              "15%",
+              "22.5%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+            "options": [
+              "42",
+              "40",
+              "36",
+              "44"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Region A has 120 documents with a 10% error rate. Region B has 80 documents with a 5% error rate. What is the combined error rate?",
+            "options": [
+              "7.5%",
+              "7%",
+              "8.5%",
+              "8%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Analyst A tags 60 documents per hour and Analyst B tags 40 per hour. Working together, how long will they take to tag 500 documents?",
+            "options": [
+              "4 hours",
+              "6 hours",
+              "5 hours",
+              "5.5 hours"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "The average of 5 numbers is 40. After one number is removed, the average of the remaining 4 is 38. What number was removed?",
+            "options": [
+              "42",
+              "46",
+              "50",
+              "48"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Company X has 50 million shares outstanding priced at $24 each. What is its market capitalisation?",
+            "options": [
+              "$120 million",
+              "$1.2 billion",
+              "$12 billion",
+              "$2.4 billion"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A:B = 2:3 and B:C = 4:5. What is A:B:C?",
+            "options": [
+              "2:3:5",
+              "8:12:20",
+              "8:12:15",
+              "6:9:10"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Every 10-Q is a quarterly report. Document Z is not a quarterly report. What follows?",
+            "options": [
+              "Document Z is a 10-K",
+              "Document Z is not a 10-Q",
+              "Document Z is an annual report",
+              "Nothing can be concluded about Z"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Sales were 400 in Q1 and 460 in Q2. If Q3 grows at the same percentage rate as Q1 to Q2, what are Q3 sales?",
+            "options": [
+              "529",
+              "520",
+              "525",
+              "530"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A team's error rate fell from 8% to 6%. How is this change best described?",
+            "options": [
+              "A 2-point fall, which is a 2% decrease",
+              "A 25-point fall, which is a 2% decrease",
+              "A 2-point fall, which is a 33% decrease",
+              "A 2-point fall, which is a 25% decrease"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What principal earns $1,200 of simple interest in 4 years at 5% per year?",
+            "options": [
+              "$4,800",
+              "$6,000",
+              "$5,000",
+              "$6,500"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Monthly documents processed: Jan 400, Feb 500, Mar 450. What are the month-on-month changes for Feb and Mar?",
+            "options": [
+              "Feb +20%, Mar -10%",
+              "Feb +25%, Mar -11.1%",
+              "Feb +25%, Mar -10%",
+              "Feb +20%, Mar -11.1%"
+            ],
+            "answer": 2
+          }
+        ],
+        "excel": [
+          {
+            "q": "A2:A4 = \"X\",\"Y\",\"Z\" and B2:B4 = 10,20,30. What does =INDEX(B2:B4, MATCH(\"Y\",A2:A4,0)) return?",
+            "options": [
+              "2",
+              "20",
+              "10",
+              "Y"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does =SUMIF(A2:A6,\"Bank\",B2:B6) do?",
+            "options": [
+              "Sums B2:B6 where the A value is \"Bank\"",
+              "Counts how often \"Bank\" appears in A2:A6",
+              "Sums A2:A6 where the B value is \"Bank\"",
+              "Returns the first B value next to \"Bank\""
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does =ROUND(3.14159,2) return?",
+            "options": [
+              "3.15",
+              "3.14",
+              "3.1",
+              "3.142"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does =MID(\"FY2024Q3\",3,4) return?",
+            "options": [
+              "Y202",
+              "024Q",
+              "2024Q",
+              "2024"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "B1 contains 0. What does =IFERROR(A1/B1,0) return?",
+            "options": [
+              "#DIV/0!",
+              "The value in A1",
+              "An empty text string",
+              "0"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "C1 contains =$A$1*B1. You copy C1 and paste it into D2. What formula is in D2?",
+            "options": [
+              "=$A$1*B2",
+              "=$B$2*C2",
+              "=$A$1*B1",
+              "=$A$1*C2"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does =COUNTIFS(A:A,\"Report\",B:B,\">2022\") count?",
+            "options": [
+              "Rows where A is \"Report\" or B is greater than 2022",
+              "Rows where A is \"Report\" and B is greater than 2022",
+              "The sum of B where A is \"Report\"",
+              "Rows where A is \"Report\" and B is less than or equal to 2022"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does =TEXT(DATE(2024,3,5),\"dd-mmm-yyyy\") return?",
+            "options": [
+              "5-3-2024",
+              "03-May-2024",
+              "05-Mar-2024",
+              "2024-03-05"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is a key advantage of XLOOKUP over VLOOKUP?",
+            "options": [
+              "It can return values to the left and defaults to exact match",
+              "It only works when the lookup column is sorted in ascending order",
+              "It can only return numbers",
+              "It does not need a lookup value"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In a pivot table, Company is in Rows. To show how many documents each company has, where should Document ID go?",
+            "options": [
+              "Filters",
+              "Columns, with nothing in Values",
+              "Values, summarised as Count",
+              "Rows, below Company"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does =TRIM(\"  Company   X  \") return?",
+            "options": [
+              "Company X",
+              "Company   X",
+              "CompanyX",
+              "\"  Company X\""
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You need the list sorted by Company A-Z and, within each company, by Date newest first. What should you do?",
+            "options": [
+              "Sort by Date only",
+              "Add two sort levels: Date first, then Company",
+              "Add two sort levels: Company first, then Date",
+              "Apply an AutoFilter on Company"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "B2 = 50 and C2 = \"No\". What does =IF(AND(B2>=50,C2=\"Yes\"),\"Pass\",\"Fail\") return?",
+            "options": [
+              "Pass",
+              "TRUE",
+              "Fail",
+              "#VALUE!"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does =CONCAT(\"Q\",3,\" \",2024) return?",
+            "options": [
+              "Q32024",
+              "Q 3 2024",
+              "Q3, 2024",
+              "Q3 2024"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A2:A100 holds company names with no blanks. Which Excel 365 formula returns the number of distinct companies?",
+            "options": [
+              "=UNIQUE(COUNTA(A2:A100))",
+              "=COUNT(UNIQUE(A2:A100))",
+              "=COUNTA(UNIQUE(A2:A100))",
+              "=COUNTIF(A2:A100,\"unique\")"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In Excel on Windows, what does Ctrl+Shift+L do?",
+            "options": [
+              "Inserts a new table",
+              "Turns AutoFilter on or off",
+              "Locks the selected cells",
+              "Opens the Find dialog"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You want to highlight document IDs that appear more than once. Which feature is quickest?",
+            "options": [
+              "Data > Text to Columns",
+              "Conditional Formatting > Duplicate Values",
+              "A Data Validation list",
+              "Conditional Formatting > Top/Bottom Rules > Top 10 Items"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "=VLOOKUP(105, A2:C20, 2, TRUE) is used, but column A is not sorted. What is the risk?",
+            "options": [
+              "It may silently return a wrong value",
+              "It always returns #REF!",
+              "It returns the value from column A",
+              "Excel ignores TRUE and finds an exact match"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does =RIGHT(\"INV-2024-0457\",4) return?",
+            "options": [
+              "0457",
+              "457",
+              "2024",
+              "-0457"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A cell containing a valid date shows #####. What is the most likely cause?",
+            "options": [
+              "The formula has an error",
+              "The date is stored as text",
+              "The sheet is protected",
+              "The column is too narrow"
+            ],
+            "answer": 3
+          }
+        ],
+        "finance": [
+          {
+            "q": "Revenue is $500M, cost of goods sold $300M and operating expenses $120M. What is operating profit?",
+            "options": [
+              "$200M",
+              "$180M",
+              "$80M",
+              "$380M"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Net income is $60M and there are 20M shares outstanding. What is EPS?",
+            "options": [
+              "$0.33",
+              "$12.00",
+              "$3.00",
+              "$1.20"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Revenue is $800 and cost of goods sold is $600. What is the gross margin?",
+            "options": [
+              "75%",
+              "25%",
+              "33%",
+              "20%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is a Form 10-Q in US filings?",
+            "options": [
+              "An annual report",
+              "A report of a major unscheduled event",
+              "A registration for an IPO",
+              "A quarterly report"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Why does a US company file a Form 8-K?",
+            "options": [
+              "To file its audited annual statements",
+              "To register a new share offering",
+              "To file its regular unaudited quarterly accounts and notes",
+              "To report significant events between periodic reports"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A company's fiscal year ends 31 March 2025 and is called FY2025. Which months are Q1 of FY2025?",
+            "options": [
+              "January to March 2025",
+              "April to June 2024",
+              "April to June 2025",
+              "January to March 2024"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Where does depreciation appear in the financial statements?",
+            "options": [
+              "As an expense, and as a reduction in asset value",
+              "Only as a cash outflow in the cash flow statement",
+              "Only as a liability on the balance sheet",
+              "As revenue on the income statement"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Using the indirect method, which item is added back to net income in operating cash flow?",
+            "options": [
+              "Dividends paid",
+              "Purchase of equipment",
+              "Loan repayment",
+              "Depreciation"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "The share price is $40 and EPS is $2. What is the P/E ratio?",
+            "options": [
+              "20",
+              "80",
+              "0.05",
+              "42"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Dividend per share is $1.50 and the share price is $50. What is the dividend yield?",
+            "options": [
+              "1.5%",
+              "33%",
+              "5%",
+              "3%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In an annual report, what does MD&A stand for?",
+            "options": [
+              "Market Data and Assets",
+              "Merger Details and Approvals",
+              "Monthly Dividend Account",
+              "Management's Discussion and Analysis"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the main difference between a regulatory filing and a press release?",
+            "options": [
+              "A press release must be audited and approved by the regulator first",
+              "A filing is a formal submission to the regulator",
+              "A filing is written by journalists",
+              "They are legally identical documents"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What are the two usual parts of an earnings call?",
+            "options": [
+              "The audit review and the tax review",
+              "The board vote and the AGM",
+              "Management's prepared remarks and analyst Q&A",
+              "The IPO roadshow followed by the first day of share trading"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does a year-over-year (YoY) comparison show?",
+            "options": [
+              "The same period this year versus last year",
+              "This quarter versus the immediately preceding quarter",
+              "This month versus the budget",
+              "This year versus five years ago"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In an earnings release, what does \"guidance\" mean?",
+            "options": [
+              "The auditor's instructions to management on accounting policy",
+              "Management's forecast of future performance",
+              "The regulator's disclosure rules",
+              "The company's historical results"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What period does an interim report cover?",
+            "options": [
+              "Exactly one full financial year",
+              "Five financial years",
+              "Less than a full year, such as a half-year",
+              "Only the IPO period"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Where are retained earnings shown?",
+            "options": [
+              "Balance sheet, equity section",
+              "Income statement, revenue line",
+              "Cash flow statement, investing section",
+              "Auditor's report"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A company does a 2-for-1 stock split. What happens?",
+            "options": [
+              "Shares double, price roughly halves, market cap unchanged",
+              "Market capitalisation doubles because there are twice as many shares",
+              "Total dividends paid double",
+              "The share price doubles"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does a proxy statement mainly contain?",
+            "options": [
+              "The company's quarterly financial statements",
+              "Information for shareholder votes, e.g. board elections",
+              "The IPO offering details",
+              "Daily share trading data"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "When is a prospectus issued?",
+            "options": [
+              "At the end of every quarter, alongside the quarterly report",
+              "When the CEO resigns",
+              "When securities are offered to the public, e.g. an IPO",
+              "Each time a dividend is paid"
+            ],
+            "answer": 2
+          }
+        ],
+        "quality": [
+          {
+            "q": "Which search finds annual reports in PDF format on Company X's own website only?",
+            "options": [
+              "\"companyx.com\" annual report pdf",
+              "filetype:companyx.com site:pdf \"annual report\"",
+              "site:pdf \"companyx annual report\"",
+              "site:companyx.com filetype:pdf \"annual report\""
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You search for Company X news but get many job ads. Which addition removes pages containing \"jobs\"?",
+            "options": [
+              "+jobs",
+              "*jobs",
+              "~jobs",
+              "-jobs"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two records: \"Q1 2024 Results\", same company, same file hash, dated 2024-04-25 and 2024-04-26. What is the best action?",
+            "options": [
+              "Keep both as two separate documents, since the dates are different",
+              "Tag one as an amendment",
+              "Treat as duplicates: keep one and verify the correct date",
+              "Tag one as a translation"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A press release on Company A acquiring Company B is tagged only to Company B. What is usually the right fix?",
+            "options": [
+              "Leave it tagged to Company B only",
+              "Tag both companies involved in the deal",
+              "Move the tag to Company A only",
+              "Remove all company tags"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A UK website shows the date 03/04/2024. What is this date in ISO format?",
+            "options": [
+              "2024-03-04",
+              "2024-04-30",
+              "2024-04-03",
+              "2024-03-24"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A news site has 100 articles, but the crawl job collects the same 10 every run. What is the most likely cause?",
+            "options": [
+              "robots.txt allows all pages",
+              "The articles are in HTML format rather than PDF",
+              "The site uses HTTPS",
+              "The job is not following pagination"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does an HTTP 301 status code mean?",
+            "options": [
+              "The page was not found",
+              "The server had an internal error and could not respond",
+              "The page has moved permanently to a new URL",
+              "Access to the page is forbidden"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A crawl log shows HTTP 403 for a source. What does this mean?",
+            "options": [
+              "The page does not exist",
+              "The server refused access to the page",
+              "The page has moved to a new address temporarily",
+              "The request succeeded"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which source is most reliable for Company X's quarterly revenue figure?",
+            "options": [
+              "A news aggregator summary",
+              "Company X's official results release or filing",
+              "An investor's personal blog",
+              "A social media post quoting the number from the call"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Row: Company \"Beta Corp\", Doc \"Q4 2023 Results\", Period end \"2023-12-31\", Published \"2023-11-15\". What is the error?",
+            "options": [
+              "The period end date is wrong for Q4",
+              "The document title format",
+              "Published date is before the period end",
+              "The company name"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Three issues arrive at once. Which do you handle first?",
+            "options": [
+              "A platform alert that has stopped all ingestion",
+              "One client's crawl job failing",
+              "A typo in an internal guide",
+              "Preparing the weekly usage report"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "When should you escalate to engineering instead of fixing an issue yourself?",
+            "options": [
+              "When one document has a wrong tag",
+              "When a crawl job needs a manual re-run",
+              "When a single date has a typo",
+              "When a parser fails across many sources at once"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In https://site.com/news?page=3, what is \"?page=3\"?",
+            "options": [
+              "The domain name",
+              "The protocol",
+              "A query parameter",
+              "A file extension"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "After a provider redesigns its site, the scraper starts saving empty titles. What is the best first step?",
+            "options": [
+              "Check the new page structure and update or report the extraction rule",
+              "Delete all of that source's documents and rebuild the job from scratch",
+              "Wait a week to see if it fixes itself",
+              "Ask the provider to change its site back"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Company X's annual report written in Spanish is ingested. Which metadata is correct?",
+            "options": [
+              "Type: Press release; Language: Spanish",
+              "Type: Annual report; Language: Spanish",
+              "Type: Annual report; Language: English",
+              "Type: Translation; Language: English"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A source's robots.txt disallows the section you want to crawl. What should you do?",
+            "options": [
+              "Respect it and seek permission or a licensed feed",
+              "Crawl it anyway using a fake browser user agent string",
+              "Crawl it at night when traffic is low",
+              "Crawl it through a VPN"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the most dependable way to detect exact duplicate PDF files?",
+            "options": [
+              "Compare file hashes (checksums)",
+              "Compare file names",
+              "Compare document titles",
+              "Compare upload times"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A news article scraped on 2024-06-10 shows its date only as \"Yesterday\". Which publication date should be stored?",
+            "options": [
+              "2024-06-10",
+              "2024-06-09",
+              "Leave the date blank",
+              "2024-06-11"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A document about \"Orion Energy\" was tagged to \"Orion Bank\". What is the most likely cause?",
+            "options": [
+              "Company matching on a shared word in the name",
+              "A wrong publication date stored on the press release",
+              "A duplicate file",
+              "A robots.txt block"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Why is an RSS feed useful for monitoring a company's press releases?",
+            "options": [
+              "It always includes the full PDF of every item",
+              "Its URL never changes",
+              "It works without any URL",
+              "It lists new items with dates in a structured format"
+            ],
+            "answer": 3
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and describe the hardest problem you have solved, at work, in an internship, or in your studies. What made it difficult and how did you approach it?",
+          "cover": [
+            "A short introduction to your background and skills",
+            "The problem and why it was hard",
+            "The steps you took and the tools you used",
+            "The result and what you would do differently"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a concise introduction relevant to a Content Analyst role",
+            "Describes a genuinely challenging, specific problem with clear context",
+            "Explains a logical approach: breaking the problem down, research, testing ideas",
+            "Mentions tools or methods used, e.g. Excel, data checks, web research, asking the right people",
+            "States a measurable or clear outcome",
+            "Shows reflection on lessons learned or what they would improve"
+          ]
+        },
+        {
+          "q": "A non-technical client complains that their quarterly results document was tagged as a \"press release\" and linked to the wrong company. Explain to them, in simple language, why this happened and what you will do.",
+          "cover": [
+            "How you acknowledge the problem",
+            "A simple explanation of how tagging works and why it went wrong",
+            "What you will fix now and by when",
+            "How you will stop it happening again"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Acknowledges the issue politely and takes ownership without blaming the client",
+            "Explains tagging in plain words, e.g. automated rules read titles and names, and similar company names or headings can confuse them",
+            "Avoids technical jargon or explains any terms used",
+            "Commits to correcting the document type and company tag, with a clear timeline",
+            "Describes prevention: reporting the rule issue, adding checks, or reviewing similar documents",
+            "Offers to follow up and confirm when the fix is done"
+          ]
+        },
+        {
+          "q": "A web scraping job that normally collects about 50 documents a day suddenly returns zero. Walk us through how you would troubleshoot it.",
+          "cover": [
+            "The first checks you would make",
+            "Possible causes you would consider",
+            "How you would decide whether to fix it or escalate",
+            "How you would handle the missed documents"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Checks the job logs and alerts for errors such as 403, 404, 429 or timeouts",
+            "Opens the source site in a browser to see if it is up and whether the URL or page layout changed",
+            "Considers causes such as site redesign, moved URLs, new JavaScript loading, blocking, robots.txt changes or a config change",
+            "Fixes simple configuration issues within the admin tool, otherwise raises a ticket with evidence to engineering",
+            "Backfills the missed documents once fixed and checks for duplicates",
+            "Informs stakeholders if clients are affected and documents the cause and fix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 3 (hardest)",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "Company X had revenue of $400M in Year 1. It grew 10% in Year 2 and then fell 10% in Year 3. What was revenue in Year 3?",
+            "options": [
+              "$400M",
+              "$396M",
+              "$404M",
+              "$392M"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Revenue grew from $100M to $121M over two years. What is the compound annual growth rate (CAGR)?",
+            "options": [
+              "10.5%",
+              "21%",
+              "10%",
+              "11%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Team A has 30 analysts with average accuracy 96%. Team B has 20 analysts with average accuracy 91%. What is the average accuracy across all 50 analysts?",
+            "options": [
+              "93.5%",
+              "93%",
+              "94.5%",
+              "94%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Of 800 documents, 25% are press releases. Of the rest, 40% are filings and the remainder are news articles. How many news articles are there?",
+            "options": [
+              "320",
+              "300",
+              "480",
+              "360"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A crawler processes 1,800 pages per hour. After an upgrade it is 25% faster. How long does it now take to process 9,000 pages?",
+            "options": [
+              "5 hours",
+              "4 hours",
+              "3.75 hours",
+              "4.5 hours"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Find the next number: 1, 2, 6, 24, 120, ?",
+            "options": [
+              "720",
+              "600",
+              "240",
+              "840"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Find the next number: 3, 5, 9, 17, 33, ?",
+            "options": [
+              "65",
+              "49",
+              "57",
+              "66"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A company has revenue of $250M, a net profit margin of 12% and 40M shares outstanding. What is its EPS?",
+            "options": [
+              "$0.60",
+              "$1.20",
+              "$0.75",
+              "$0.30"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team's error rate is 10%. It falls by 20% of its current value each month. What is the error rate after 2 months?",
+            "options": [
+              "6.4%",
+              "6%",
+              "8%",
+              "6.8%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "QC results: Analyst P checked 250 docs with 5 errors; Q checked 400 with 12 errors; R checked 150 with 2 errors. Who has the lowest error rate?",
+            "options": [
+              "P",
+              "Q",
+              "R",
+              "P and R are equal"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Four documents W, X, Y and Z were published on different days. X came after W, Z came before W, and Y came after X. Which was published first?",
+            "options": [
+              "W",
+              "Z",
+              "X",
+              "Y"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "$8,000 is invested at 5% per year for 2 years. How much more interest does annual compounding earn than simple interest?",
+            "options": [
+              "$40",
+              "$0",
+              "$20",
+              "$10"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Company X has 100M shares at $30. It issues 20M new shares and the price then falls to $28. What is the new market capitalisation?",
+            "options": [
+              "$3.00 billion",
+              "$3.60 billion",
+              "$2.80 billion",
+              "$3.36 billion"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Quarterly revenue: Q1 = 200, Q2 = 220, Q3 = ?, Q4 = 260. Annual revenue is 920. By roughly what percentage did Q3 grow over Q2?",
+            "options": [
+              "9.1%",
+              "10%",
+              "8.3%",
+              "9.5%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "60% of a batch are PDFs. 15% of the PDFs and 5% of the other files failed parsing. What percentage of the whole batch failed?",
+            "options": [
+              "10%",
+              "11%",
+              "20%",
+              "12%"
+            ],
+            "answer": 1
+          }
+        ],
+        "excel": [
+          {
+            "q": "A2:A6 = 5, 10, 15, 20, 25. What does =SUMPRODUCT((A2:A6>10)*A2:A6) return?",
+            "options": [
+              "60",
+              "75",
+              "45",
+              "3"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "\"Z9\" does not exist in A2:A10. What does =XLOOKUP(\"Z9\", A2:A10, B2:B10, \"Missing\") return?",
+            "options": [
+              "Missing",
+              "#N/A",
+              "0",
+              "An empty cell"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Prices are in column D and company IDs are in column F. Which formula returns the price for the ID in H2?",
+            "options": [
+              "=VLOOKUP(H2,D:F,-2,FALSE)",
+              "=VLOOKUP(H2,F:D,1,FALSE)",
+              "=INDEX(D:D,MATCH(H2,F:F,0))",
+              "=MATCH(H2,D:D,0)"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does =COUNTIFS(B:B,\"Annual*\",C:C,\">=\"&DATE(2024,1,1)) count?",
+            "options": [
+              "Rows where B is exactly the text \"Annual*\"",
+              "Rows where B contains \"Annual\" anywhere or C is on or after 1 Jan 2024",
+              "Rows where B starts with \"Annual\" and C is on or after 1 Jan 2024",
+              "Rows where C is before 1 Jan 2024"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does =FILTER(A2:C100, B2:B100=\"Press release\", \"None\") return?",
+            "options": [
+              "Only the first matching row",
+              "The number of rows where B is \"Press release\", or \"None\" if zero",
+              "All rows where B is \"Press release\", or \"None\" if there are none",
+              "A column of TRUE/FALSE values"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which cell's value does =INDEX(A1:C3,2,3) return?",
+            "options": [
+              "B3",
+              "C3",
+              "B2",
+              "C2"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "B2 contains =$A2*B$1. You copy B2 and paste it into C3. What formula is in C3?",
+            "options": [
+              "=$A3*C$1",
+              "=$A2*C$1",
+              "=$A3*B$1",
+              "=A3*C1"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does =TEXT(0.256,\"0.0%\") return?",
+            "options": [
+              "0.3%",
+              "25.6%",
+              "25.60%",
+              "2.6%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which formula in B2, filled down, flags only the second and later occurrences of each value in column A?",
+            "options": [
+              "=IF(COUNTIF(A:A,A2)>1,\"Dup\",\"\")",
+              "=IF(COUNTIF($A$2:A2,A2)>1,\"Dup\",\"\")",
+              "=IF(COUNTIF($A$2:$A$100,A2)>1,\"Dup\",\"\")",
+              "=IF(A2=A1,\"Dup\",\"\")"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A column of dates stored as text such as \"2024-03-15\" will not sort or filter as dates. What fixes it?",
+            "options": [
+              "Select the column and apply a Short Date number format, then re-sort it",
+              "Use TRIM on the column",
+              "Sort the column Z to A",
+              "Convert them to real dates, e.g. with DATEVALUE or Text to Columns"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "B2 = 75. What does =IFS(B2>=90,\"High\",B2>=75,\"Medium\",TRUE,\"Low\") return?",
+            "options": [
+              "High",
+              "Low",
+              "Medium",
+              "#VALUE!"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does =SUMIFS(C:C, A:A, \"X\", B:B, \"<>Draft\") calculate?",
+            "options": [
+              "Sum of C where A is \"X\" and B is \"Draft\"",
+              "Sum of C where A is \"X\" and B is not \"Draft\"",
+              "Sum of C where A is not \"X\"",
+              "Sum of C where A is \"X\", or where B is not \"Draft\""
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A pivot table shows \"Count of Revenue\" instead of \"Sum of Revenue\" by default. What is the most likely cause?",
+            "options": [
+              "The pivot cache is full",
+              "The Revenue column contains blanks or text values",
+              "The source data is sorted",
+              "A filter is applied to the pivot"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A2 = \"ACME-Q3-2024\". What does =LEFT(A2,FIND(\"-\",A2)-1) return?",
+            "options": [
+              "ACME-",
+              "Q3",
+              "ACME",
+              "ACM"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "VLOOKUP returns #N/A even though the ID is visible in the lookup column. What is a common cause?",
+            "options": [
+              "The lookup column is too narrow to display the ID",
+              "The sheet is protected",
+              "The cell uses a different font",
+              "A trailing space or a number stored as text"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A2:A6 = X, Y, X, Z, Y. What does =ROWS(UNIQUE(A2:A6)) return?",
+            "options": [
+              "3",
+              "5",
+              "2",
+              "1"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A1 = 10, A2 = \"5\" (stored as text), A3 = TRUE. What does =SUM(A1:A3) return?",
+            "options": [
+              "16",
+              "15",
+              "#VALUE!",
+              "10"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Column D must accept only dates in calendar year 2024. Which Data Validation setting does this?",
+            "options": [
+              "Allow Whole number, between 20240101 and 20241231",
+              "Allow Date, between 1-Jan-2024 and 31-Dec-2024",
+              "Allow Text length, equal to 10",
+              "Allow List, with source \"2024\""
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In Excel on Windows, which shortcut selects from the active cell down to the last filled cell in that column?",
+            "options": [
+              "Ctrl+Down Arrow",
+              "Shift+Space",
+              "Ctrl+Shift+Right Arrow",
+              "Ctrl+Shift+Down Arrow"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does =EOMONTH(DATE(2024,2,10),0) return?",
+            "options": [
+              "29-Feb-2024",
+              "28-Feb-2024",
+              "31-Jan-2024",
+              "31-Mar-2024"
+            ],
+            "answer": 0
+          }
+        ],
+        "finance": [
+          {
+            "q": "Revenue $1,000M, gross margin 40%, operating expenses $250M, interest $30M, tax rate 25%. What is net income?",
+            "options": [
+              "$112.5M",
+              "$120M",
+              "$67.5M",
+              "$90M"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A company reports net income of $50M but operating cash flow of -$10M. What is the most likely explanation?",
+            "options": [
+              "High depreciation charges",
+              "A large rise in receivables or inventory",
+              "A large share buyback",
+              "A large dividend payment"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why is diluted EPS usually lower than or equal to basic EPS?",
+            "options": [
+              "It excludes all non-cash expenses",
+              "It uses next year's forecast earnings",
+              "It ignores preferred shares entirely",
+              "It assumes options and convertibles become shares"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A company's fiscal year ends 30 June. A release in August 2025 is titled \"Q4 FY25 Results\". Which period does it most likely cover?",
+            "options": [
+              "October to December 2025",
+              "July to September 2025",
+              "January to March 2025",
+              "April to June 2025"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Company X restates last year's revenue in its new annual report. What is the best handling on a data platform?",
+            "options": [
+              "Overwrite the old figure with the new one and remove the original",
+              "Keep the original and record the new figure labelled as restated",
+              "Ignore the restatement",
+              "Delete last year's annual report"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In US filings, what is a Form 10-K/A?",
+            "options": [
+              "An amendment to a previously filed annual report",
+              "A short summary of the quarterly report",
+              "The auditor's letter to shareholders",
+              "An abbreviated annual report filed by small companies only"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A company buys back shares while net income stays the same. What happens to EPS?",
+            "options": [
+              "It falls, because cash has been spent",
+              "It stays the same",
+              "It rises, because fewer shares are outstanding",
+              "It becomes negative"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "How is EBITDA commonly calculated?",
+            "options": [
+              "Operating profit + depreciation + amortisation",
+              "Net income + dividends paid",
+              "Revenue - cost of goods sold",
+              "Operating profit - interest - tax"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Revenue is $2.0B versus $1.6B a year ago. Net income is $100M versus $120M. Which statement is correct?",
+            "options": [
+              "Revenue grew 20% while net income fell 20%",
+              "Revenue grew 25% while net income fell 20%",
+              "Revenue grew 25% while net income fell about 16.7%",
+              "Revenue grew 20% while net income fell about 16.7%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In the US, which type of issuer typically files a Form 20-F?",
+            "options": [
+              "A US smaller reporting company, for its quarterly report",
+              "A mutual fund, for its holdings list",
+              "A company insider, for a share trade",
+              "A foreign private issuer, for its annual report"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A filing reports that a director bought 10,000 shares of the company. What type of document is this?",
+            "options": [
+              "Earnings release",
+              "Insider transaction filing",
+              "Prospectus",
+              "Proxy statement for the annual meeting"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "An investor buys shares on the ex-dividend date. What happens to the upcoming dividend?",
+            "options": [
+              "The investor receives double the dividend",
+              "The investor does not receive it",
+              "The dividend is paid on that same day",
+              "The dividend is cancelled for all holders"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Operating cash flow is $300M, capital expenditure $120M and dividends $50M. What is free cash flow (OCF minus capex)?",
+            "options": [
+              "$130M",
+              "$250M",
+              "$180M",
+              "$420M"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Under accrual accounting, a service is delivered in December and paid for in January. When is the revenue recognised?",
+            "options": [
+              "January",
+              "Split equally between both months",
+              "December",
+              "When the invoice is sent in February"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "When does goodwill arise on a balance sheet?",
+            "options": [
+              "When an acquirer pays more than the fair value of net assets",
+              "When the company's share price rises",
+              "When the company pays a dividend",
+              "When the company spends heavily on advertising to build its brand"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Company X is listed on two exchanges with two different tickers. How should its documents be handled?",
+            "options": [
+              "Map both tickers to one company entity",
+              "Treat it as two separate companies",
+              "Ignore documents filed under the second ticker",
+              "Merge it with its largest shareholder"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An earnings call opens with a \"safe harbor\" statement. What does it warn listeners about?",
+            "options": [
+              "The call is confidential and must not be shared",
+              "The auditor has approved every number discussed",
+              "Forward-looking statements may differ from actual results",
+              "Shareholders are guaranteed a return"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Current assets are $500M and current liabilities are $350M. What is the current ratio?",
+            "options": [
+              "0.70",
+              "1.50",
+              "$150M",
+              "1.43"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "An annual report breaks down revenue and profit by business line and region. What is this disclosure called?",
+            "options": [
+              "Consolidated statement",
+              "Segment reporting",
+              "Related-party disclosure",
+              "Statement of changes in equity"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "How does a glossy \"annual report to shareholders\" usually differ from a Form 10-K?",
+            "options": [
+              "It is a designed shareholder document; the 10-K is the formal filing",
+              "It is filed with the regulator every quarter rather than once a year",
+              "It never contains financial statements",
+              "It replaces the need to file a 10-K"
+            ],
+            "answer": 0
+          }
+        ],
+        "quality": [
+          {
+            "q": "A crawl job collected 40 documents yesterday and 0 today. The site opens normally in a browser. What should you check first?",
+            "options": [
+              "Whether more server capacity can be bought for the crawler",
+              "Whether the job can be deleted",
+              "Whether the site should be marked as dead",
+              "Whether the listing page's URL or layout has changed"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A crawl log shows many HTTP 429 responses from a source. What does this mean and what should you do?",
+            "options": [
+              "Page not found; remove the URL",
+              "Server moved; update the DNS settings",
+              "Too many requests; slow the crawl rate",
+              "Unauthorised; enter a password in the job"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Official IR page: published 28 Mar 2024. PDF metadata: created 15 Feb 2024. Crawler: fetched 2 Apr 2024. Which publication date should be stored?",
+            "options": [
+              "15 Feb 2024",
+              "28 Mar 2024",
+              "2 Apr 2024",
+              "31 Dec 2023"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The same earnings release arrives from Company X's IR site and a newswire, with slightly different titles. What should you do?",
+            "options": [
+              "Treat as duplicates; keep the version your source rules prefer",
+              "Keep both as separate documents",
+              "Delete both until the company confirms",
+              "Keep both, tagging the newswire copy as a separate press release"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which query finds Company X investor presentation PDFs from 2024 on its own site, excluding careers pages?",
+            "options": [
+              "companyx.com investor presentation pdf 2024 careers",
+              "site:companyx.com filetype:pdf \"investor presentation\" 2024 -careers",
+              "site:companyx.com filetype:pdf -\"investor presentation\" 2024",
+              "filetype:companyx.com site:pdf \"investor presentation\" 2024 -careers"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A robots.txt file contains \"Disallow: /investors/private/\". What does this mean?",
+            "options": [
+              "Only /investors/private/ may be crawled",
+              "The whole website is blocked to crawlers",
+              "Crawlers should not access URLs under /investors/private/",
+              "The folder needs a login password"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Listing pages run ?page=1 to ?page=50. robots.txt allows all, and pages 11-50 open fine, but the job stops at page 10. Most likely cause?",
+            "options": [
+              "The site is down after page 10",
+              "Pages 11-50 are HTML, not PDF",
+              "The duplicate filter removed pages 11-50",
+              "The job's page limit is set to 10"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In earnings season, 500 alerts are queued; 30 are \"failed to parse\" for the same source. What is the best approach?",
+            "options": [
+              "Work strictly oldest-first, one alert at a time",
+              "Close all 30 as noise",
+              "Wait until earnings season ends",
+              "Group them, fix or escalate the shared cause once, then reprocess"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Documents about \"Apex Software\" keep getting tagged to \"Apex Mining\". Besides fixing them, what prevents recurrence?",
+            "options": [
+              "Delete the Apex Mining entity",
+              "Report the matching rule with examples so it uses identifiers",
+              "Ask the client to ignore the wrong tags",
+              "Fix only the documents the client notices and leave the rule as it is"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A provider sends MM/DD/YYYY dates but your system reads DD/MM/YYYY. What will you see?",
+            "options": [
+              "Days 1-12 are silently swapped; days 13 and above fail",
+              "Every single date fails to load",
+              "Only the year is read incorrectly",
+              "No visible effect on the data"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A key client's transcripts are missing for 3 companies, and the provider's status page shows an outage. Best action?",
+            "options": [
+              "Copy the transcripts from a random blog",
+              "Log a ticket, update the client with an ETA, backfill later",
+              "Wait silently until the provider recovers, then check the gaps later",
+              "Close the issue as resolved"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Two PDFs titled \"Q3 2024 Results Presentation\" have different sizes; one has an extra slide with corrected figures. What are they?",
+            "options": [
+              "Exact duplicates; delete either one, because the titles match",
+              "Documents for two different companies",
+              "An original and a revised version; keep the latest per rules",
+              "Translations of the same document"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Company X's IR page and the regulator's database show different versions of the same 10-Q. Which is the authoritative filed version?",
+            "options": [
+              "The version on the IR page",
+              "Whichever copy has the more recent file date",
+              "The version in the regulator's database",
+              "The version on a news aggregator"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In https://ir.companyx.com/reports/2024/Q3.pdf?lang=en#page=4, which part is the path to the file?",
+            "options": [
+              "/reports/2024/Q3.pdf",
+              "ir.companyx.com",
+              "?lang=en",
+              "#page=4"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "The crawler's fetched HTML lacks the document list you see in your browser. What is the most likely cause?",
+            "options": [
+              "The list is loaded by JavaScript after the page loads",
+              "robots.txt blocks the list",
+              "The PDFs are corrupt",
+              "The site's SSL certificate has expired, so the list is hidden"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Tickets: (1) client SLA breach in 1 hour, small fix; (2) platform-wide bug engineering is already fixing; (3) documentation update. Best order?",
+            "options": [
+              "Do 3, then 2, then 1",
+              "Fix 1, then check status of 2, then do 3",
+              "Try to code your own fix for 2, then do 1, then 3",
+              "Fix 1, then do 3, then ignore 2"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a QC sample of 200 documents, 8 had a wrong type and 6 a wrong date; 2 had both. How many had at least one error?",
+            "options": [
+              "12",
+              "14",
+              "16",
+              "10"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An RSS item has pubDate \"Tue, 05 Mar 2024 21:30:00 -0500\". Converted to UTC, what is the date?",
+            "options": [
+              "2024-03-05",
+              "2024-03-04",
+              "2024-03-07",
+              "2024-03-06"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Company X moved its IR site to a new domain; old URLs now 301-redirect. What should you do with the crawl job?",
+            "options": [
+              "Leave it unchanged indefinitely",
+              "Delete the job",
+              "Point it at the new URLs and check for coverage gaps",
+              "Crawl both domains and accept duplicates"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A client says documents arrive late. Data: 90% arrive within 2 hours, but one source averages 26 hours. Best response?",
+            "options": [
+              "Tell the client 90% on time is fine",
+              "Increase every crawl's frequency",
+              "Ask the client to stop using that source",
+              "Fix the slow source's schedule and report back with data"
+            ],
+            "answer": 3
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and tell us about a mistake you made at work or in your studies. What happened, how did you handle it, and what did you change afterwards?",
+          "cover": [
+            "A short introduction to your background",
+            "The mistake and its impact",
+            "How you owned it and fixed it",
+            "What you changed to prevent it happening again"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a brief, relevant introduction",
+            "Describes a real, specific mistake honestly, without blaming others",
+            "Explains the impact clearly, e.g. on data, a client or a deadline",
+            "Shows ownership: reported it promptly and took corrective action",
+            "Describes a concrete process change, e.g. a checklist, validation step or second review",
+            "Links the lesson to accuracy and quality in content operations"
+          ]
+        },
+        {
+          "q": "It is peak earnings season. Over 300 alerts are in the queue, a major client reports that results for 15 companies are missing, and engineering says it cannot look at new tickets until tomorrow. How do you prioritise and what do you do?",
+          "cover": [
+            "How you decide what to handle first",
+            "How you look for a common cause among the alerts and gaps",
+            "What you can fix yourself versus what you escalate",
+            "How you communicate with the client, your manager and engineering"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Triages by impact and urgency: client-facing gaps and time-sensitive results first, low-impact alerts later",
+            "Groups alerts and missing documents to find shared root causes, e.g. one source or provider failing",
+            "Uses workarounds within their remit, such as manual onboarding of the missing results from official sources",
+            "Raises a clear, prioritised ticket with evidence so engineering can act quickly, and flags business impact to the manager",
+            "Gives the client a prompt, honest update with a timeline and follows up",
+            "Logs actions and proposes a prevention step after the peak, such as monitoring or extra checks"
+          ]
+        },
+        {
+          "q": "A client notices that the revenue figure for Company X on our platform differs from the company's press release, and a third value appears on a financial news site. How would you investigate, correct the data, and prevent this in future?",
+          "cover": [
+            "How you identify the correct figure",
+            "Possible reasons the numbers differ",
+            "How you correct the record and inform the client",
+            "What process change you would suggest"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Goes to the primary source (official filing and company release) and confirms period, units and currency",
+            "Considers causes such as restatement, reported vs adjusted figures, fiscal vs calendar periods, units (thousands vs millions) or a data entry error",
+            "Explains why the news site is a secondary source and should not override the filing",
+            "Corrects the platform record with source and date noted, labels restated figures, and checks related records for the same error",
+            "Communicates the cause and fix clearly to the client",
+            "Suggests prevention such as validation rules, source priority rules, or a second review for key figures"
+          ]
+        }
+      ]
+    }
+  ]
+}

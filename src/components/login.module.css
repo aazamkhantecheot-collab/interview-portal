@@ -1,0 +1,40 @@
+.login { display: grid; gap: 4px; }
+.form { display: grid; gap: 14px; }
+.form :global(.field) { margin: 0; }
+.wide { width: 100%; }
+.note { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 8px; padding: 12px 14px; border-radius: 14px; background: var(--pinkSoft); color: var(--pinkInk); font-size: 14.5px; }
+.note svg { margin-top: 2px; }
+.sent { display: flex; gap: 12px; align-items: flex-start; }
+.sent p { margin: 0 0 2px; font-size: 14.5px; }
+.sentIcon { display: grid; place-items: center; width: 38px; height: 38px; flex: none; border-radius: 12px; background: var(--pinkSoft); color: var(--pinkInk); }
+
+.otp { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 8px; margin: 6px 0 2px; }
+.otpInput {
+  position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%;
+  border: 0; padding: 0; background: transparent; color: transparent; caret-color: transparent;
+  font-size: 16px; letter-spacing: 2em; outline: none; cursor: text;
+}
+.otpInput::selection { background: transparent; }
+.digit {
+  display: grid; place-items: center; height: 60px; border-radius: 14px;
+  border: 1px solid var(--line); background: var(--bg); box-shadow: var(--shadow-sm);
+  font-family: var(--display); font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s var(--spring);
+}
+.filled { border-color: #d9cdc6; animation: pop 0.3s var(--spring); }
+.active { border-color: var(--pink); box-shadow: 0 0 0 4px rgba(253, 42, 131, 0.14); }
+.active:not(.filled)::after { content: ""; width: 2px; height: 26px; border-radius: 1px; background: var(--pink); animation: caret 1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+.links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.link { display: inline-flex; align-items: center; gap: 6px; padding: 6px 0; border: 0; background: none; color: var(--mut); font-size: 14px; font-weight: 550; cursor: pointer; }
+.link:hover:not(:disabled) { color: var(--ink); }
+.link:disabled { opacity: 0.6; cursor: default; }
+.err { margin: 10px 0 0; }
+.err svg { margin-top: 1px; }
+
+@media (max-width: 420px) {
+  .otp { gap: 6px; }
+  .digit { height: 54px; font-size: 22px; border-radius: 12px; }
+}
+@keyframes pop { from { opacity: 0.4; transform: scale(0.9); } to { opacity: 1; transform: none; } }

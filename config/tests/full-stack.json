@@ -1,0 +1,2493 @@
+{
+  "role": "Full Stack Developer",
+  "title": "Full Stack Developer assessment",
+  "maxAttempts": 3,
+  "passPercent": 60,
+  "videoAfterSection": 2,
+  "thinkSeconds": 20,
+  "sections": [
+    {
+      "key": "aptitude",
+      "name": "Aptitude and logic",
+      "seconds": 45,
+      "count": 15
+    },
+    {
+      "key": "frontend",
+      "name": "Frontend: HTML, CSS, JavaScript and React",
+      "seconds": 40,
+      "count": 20
+    },
+    {
+      "key": "backend",
+      "name": "Backend, APIs and databases",
+      "seconds": 40,
+      "count": 20
+    },
+    {
+      "key": "engineering",
+      "name": "Git, security, testing and deployment",
+      "seconds": 30,
+      "count": 20
+    }
+  ],
+  "levels": [
+    {
+      "name": "Level 1",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "A shirt is sold for Rs 800 after a 20% discount. What was its original price?",
+            "options": [
+              "Rs 1040",
+              "Rs 960",
+              "Rs 1000",
+              "Rs 900"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Find the next number: 2, 6, 12, 20, 30, ?",
+            "options": [
+              "36",
+              "44",
+              "40",
+              "42"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "The ratio of boys to girls in a class of 40 students is 3:5. How many girls are there?",
+            "options": [
+              "25",
+              "15",
+              "24",
+              "30"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the binary number 1011 in decimal?",
+            "options": [
+              "11",
+              "9",
+              "13",
+              "7"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "How many times does the loop body run?\nfor (let i = 0; i < 10; i += 2) { ... }",
+            "options": [
+              "10",
+              "6",
+              "5",
+              "4"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A train travels at 60 km/h. How far does it travel in 2 hours 30 minutes?",
+            "options": [
+              "160 km",
+              "150 km",
+              "120 km",
+              "130 km"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "All bloops are razzies. All razzies are lazzies. Which statement must be true?",
+            "options": [
+              "All lazzies are bloops",
+              "All bloops are lazzies",
+              "Some razzies are not bloops",
+              "No lazzie is a bloop"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the average of 4, 8, 12 and 16?",
+            "options": [
+              "10",
+              "11",
+              "9",
+              "12"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is 15% of 240?",
+            "options": [
+              "40",
+              "32",
+              "30",
+              "36"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "If 5 pens cost Rs 60, how much do 8 pens cost?",
+            "options": [
+              "Rs 84",
+              "Rs 90",
+              "Rs 96",
+              "Rs 100"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A can finish a job in 6 days and B can finish it in 3 days. Working together, how many days do they need?",
+            "options": [
+              "3 days",
+              "1.5 days",
+              "2 days",
+              "4.5 days"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Find the next number: 1, 1, 2, 3, 5, 8, ?",
+            "options": [
+              "12",
+              "11",
+              "15",
+              "13"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the largest value an 8-bit unsigned integer can hold?",
+            "options": [
+              "128",
+              "255",
+              "127",
+              "256"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "If CAT is coded as DBU, how is DOG coded?",
+            "options": [
+              "EPI",
+              "CNF",
+              "DPH",
+              "EPH"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A price is increased by 10% and then the new price is decreased by 10%. What is the net change?",
+            "options": [
+              "1% increase",
+              "1% decrease",
+              "2% decrease",
+              "No change"
+            ],
+            "answer": 1
+          }
+        ],
+        "frontend": [
+          {
+            "q": "What does this print?\nconsole.log(typeof null);",
+            "options": [
+              "\"undefined\"",
+              "\"number\"",
+              "\"object\"",
+              "\"null\""
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does this print?\nconsole.log(1 == \"1\", 1 === \"1\");",
+            "options": [
+              "false false",
+              "true false",
+              "false true",
+              "true true"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which element is the most accessible choice for a clickable control that runs JavaScript and does not navigate?",
+            "options": [
+              "<button type=\"button\">",
+              "<div onclick=\"...\">",
+              "<span onclick=\"...\">",
+              "<a> without an href"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "With box-sizing: content-box, an element has width: 100px; padding: 10px; border: 2px solid. What is its total rendered width?",
+            "options": [
+              "100px",
+              "112px",
+              "120px",
+              "124px"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which declaration is block-scoped and cannot be redeclared in the same scope?",
+            "options": [
+              "let",
+              "A var declared inside a function",
+              "var",
+              "An undeclared assignment like x = 1"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which array method returns a new array containing only the elements that pass a test?",
+            "options": [
+              "filter()",
+              "forEach()",
+              "find()",
+              "map()"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In a React component, which should hold a value that changes and must update what is shown on screen?",
+            "options": [
+              "A module-level variable",
+              "useState",
+              "useRef",
+              "A local let variable"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why does React ask for a key prop on items rendered from a list?",
+            "options": [
+              "To identify which items changed, were added or removed",
+              "To send each item's unique ID to the server with the form data",
+              "To sort the list items automatically",
+              "To make each item focusable with the keyboard"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In a flex container with the default flex-direction, what does justify-content: center do?",
+            "options": [
+              "Centres the text inside each item",
+              "Centres items both ways",
+              "Centres items vertically",
+              "Centres items horizontally"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which selector has the highest specificity?",
+            "options": [
+              ".nav .item",
+              "div.item",
+              "#nav .item",
+              "nav li a"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "When is data in sessionStorage cleared?",
+            "options": [
+              "When the browser cache is emptied",
+              "When the tab or window is closed",
+              "After 24 hours",
+              "Never, unless code removes it"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a form's submit handler, what does event.preventDefault() do?",
+            "options": [
+              "Clears all the form fields",
+              "Stops the event from bubbling to parent elements",
+              "Removes the submit listener so the handler runs only once",
+              "Stops the browser's default submit and page reload"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does this print?\nconsole.log(\"5\" + 3, \"5\" - 3);",
+            "options": [
+              "8 2",
+              "53 2",
+              "8 NaN",
+              "53 NaN"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the main purpose of the alt attribute on an <img>?",
+            "options": [
+              "A tooltip that appears on hover in all browsers",
+              "A text alternative for screen readers and failed loads",
+              "Setting the image's title shown in search engine results only",
+              "Improving image compression"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "An element has position: absolute. Relative to what is it positioned?",
+            "options": [
+              "Its nearest positioned (non-static) ancestor",
+              "Always its direct parent",
+              "Always the <body> element",
+              "Always the browser viewport, wherever it is in the DOM"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In TypeScript, what happens with this line?\nlet count: number = \"5\";",
+            "options": [
+              "A runtime TypeError",
+              "The string is converted to 5",
+              "It compiles with no error",
+              "A compile-time type error"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which statement about props in React is correct?",
+            "options": [
+              "They can only hold strings and numbers",
+              "A child should modify them to update its parent",
+              "They are read-only inputs passed from the parent",
+              "They are saved in localStorage so they survive a page reload"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which statement about arrow functions is correct?",
+            "options": [
+              "They have their own arguments object",
+              "They can be called with new to create objects",
+              "They take this from the surrounding scope",
+              "They always have this set to the global object"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does this print?\nconst arr = [1, 2];\narr.push(3);\nconsole.log(arr.length);",
+            "options": [
+              "TypeError: Assignment to constant variable",
+              "undefined",
+              "2",
+              "3"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does this print, in order?\nconsole.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nconsole.log(\"C\");",
+            "options": [
+              "B A C",
+              "C A B",
+              "A C B",
+              "A B C"
+            ],
+            "answer": 2
+          }
+        ],
+        "backend": [
+          {
+            "q": "Which HTTP method is normally used to create a new resource in a REST API?",
+            "options": [
+              "HEAD",
+              "DELETE",
+              "POST",
+              "GET"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which status code means the requested resource was not found?",
+            "options": [
+              "403",
+              "400",
+              "500",
+              "404"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does HTTP status 201 mean?",
+            "options": [
+              "Accepted for later processing",
+              "OK, with no content",
+              "Moved permanently",
+              "Created"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A logged-in user requests a resource they do not have permission to see. Which status code fits best?",
+            "options": [
+              "403 Forbidden",
+              "405 Method Not Allowed",
+              "400 Bad Request",
+              "401 Unauthorized"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which HTTP method is defined as safe, meaning it should not change server state?",
+            "options": [
+              "DELETE",
+              "GET",
+              "PATCH",
+              "POST"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which SQL clause filters rows before they are grouped?",
+            "options": [
+              "WHERE",
+              "HAVING",
+              "ORDER BY",
+              "LIMIT"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does an INNER JOIN between two tables return?",
+            "options": [
+              "All rows from both tables",
+              "Only rows that have a match in both tables",
+              "Only rows with no match in the other table",
+              "All rows from the left table"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is true of a primary key?",
+            "options": [
+              "It must always be a text column",
+              "It can repeat if the rows are in different years",
+              "It uniquely identifies each row and cannot be NULL",
+              "A table can have several primary keys, one for each column it has"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does adding an index on a column mainly speed up?",
+            "options": [
+              "Queries that search or filter on that column",
+              "Inserting many new rows into the table in a single batch",
+              "Changing the column's data type",
+              "Deleting the whole table"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which endpoint best follows REST conventions for fetching the orders of user 42?",
+            "options": [
+              "GET /users/42/orders",
+              "POST /getOrders?user=42",
+              "GET /orders/fetch/42/all",
+              "POST /users/42/orders/list"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which Content-Type header should a JSON request body use?",
+            "options": [
+              "text/json-data",
+              "application/json",
+              "text/html",
+              "application/x-javascript"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "How does Node.js handle many concurrent connections on a single main thread?",
+            "options": [
+              "It handles one request at a time and queues the rest",
+              "It creates a new OS thread for every request",
+              "It forks a new process for each request",
+              "Non-blocking I/O with an event loop"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "How does MongoDB store records?",
+            "options": [
+              "As BSON documents in collections",
+              "As rows in tables with a fixed schema",
+              "As plain CSV lines in one file",
+              "As nodes and edges in a graph"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In ACID, what does the A stand for?",
+            "options": [
+              "Availability",
+              "Accuracy",
+              "Atomicity",
+              "Authentication"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does SELECT COUNT(*) FROM users; return?",
+            "options": [
+              "Every row of users",
+              "The number of rows in users",
+              "The highest user ID",
+              "The number of columns in users"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which SQL statement removes only the rows that match a condition?",
+            "options": [
+              "ALTER TABLE ... DROP COLUMN ...",
+              "DROP TABLE ...",
+              "DELETE FROM ... WHERE ...",
+              "TRUNCATE TABLE ..."
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does the HttpOnly flag on a cookie do?",
+            "options": [
+              "Sends the cookie only over HTTPS",
+              "Stops JavaScript from reading the cookie",
+              "Encrypts the cookie's value",
+              "Deletes the cookie as soon as the browser tab is closed"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does it mean that REST APIs are stateless?",
+            "options": [
+              "Responses can never be cached",
+              "The server never stores any data in a database between requests",
+              "Clients cannot log in",
+              "Each request carries all the information needed to handle it"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the main reason to add a cache in front of a database?",
+            "options": [
+              "To enforce foreign keys",
+              "To replace database backups",
+              "To serve repeated reads faster and reduce database load",
+              "To make every write permanent even if the database crashes"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "With 1-based pages, which items does GET /products?page=3&limit=20 usually return?",
+            "options": [
+              "Items 40 to 60",
+              "Items 21 to 40",
+              "Items 60 to 80",
+              "Items 41 to 60"
+            ],
+            "answer": 3
+          }
+        ],
+        "engineering": [
+          {
+            "q": "Which command creates a new branch called feature and switches to it?",
+            "options": [
+              "git branch -d feature",
+              "git push origin feature",
+              "git checkout -b feature",
+              "git merge feature"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does git clone do?",
+            "options": [
+              "Duplicates the current branch",
+              "Uploads your commits to the remote",
+              "Creates an empty repository on GitHub",
+              "Copies a remote repository to your machine"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "By default, git pull is equivalent to which steps?",
+            "options": [
+              "git fetch followed by git merge",
+              "git clone followed by git checkout",
+              "git push followed by git fetch",
+              "git commit followed by git push"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is a .gitignore file for?",
+            "options": [
+              "Blocking pushes to the main branch",
+              "Deleting files that are already committed",
+              "Listing untracked files Git should ignore",
+              "Hiding commits from other developers"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is cross-site scripting (XSS)?",
+            "options": [
+              "Guessing user passwords with many attempts",
+              "Injecting malicious script into pages other users view",
+              "Flooding a server with traffic",
+              "Reading data straight from another website's database server"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the best defence against SQL injection?",
+            "options": [
+              "Hiding error messages from users",
+              "Using POST instead of GET",
+              "Parameterised queries (prepared statements)",
+              "Removing spaces from user input"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Where should an API secret key for a backend service be kept?",
+            "options": [
+              "In environment variables or a secrets manager",
+              "Hard-coded in the source code and committed to the repository",
+              "In a public README for the team",
+              "In the frontend JavaScript bundle"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does HTTPS add over plain HTTP?",
+            "options": [
+              "Protection against all bugs in the app",
+              "Automatic user login",
+              "Faster database queries",
+              "Encryption in transit and server authentication"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does a unit test check?",
+            "options": [
+              "The whole system end to end, driven through a real browser",
+              "One small piece of code, such as a function, in isolation",
+              "How the app behaves under heavy load",
+              "Whether the server's disk is full"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In CI/CD, what does CI stand for?",
+            "options": [
+              "Continuous Installation",
+              "Central Infrastructure",
+              "Continuous Integration",
+              "Code Inspection"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In Docker, what is a container?",
+            "options": [
+              "A virtual machine with its own kernel",
+              "A registry that stores images",
+              "A file listing build steps",
+              "A running instance of an image"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is a Dockerfile?",
+            "options": [
+              "A log of running containers",
+              "A backup of a container's data",
+              "A config file for the host OS",
+              "A file of instructions to build an image"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does git commit -m \"msg\" do?",
+            "options": [
+              "Uploads changes to the remote",
+              "Creates a new branch named msg",
+              "Stages all modified files",
+              "Records the staged changes with a message"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does git status show?",
+            "options": [
+              "The state of the working directory and staging area",
+              "The list of all remote repositories",
+              "Who is online in the repository",
+              "The full commit history of every branch, with each diff"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "How should user passwords be stored in the database?",
+            "options": [
+              "As a slow salted hash such as bcrypt or Argon2",
+              "Hashed with plain MD5",
+              "As plain text in a table that only admins are allowed to read",
+              "Encoded with Base64"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which of these is NOT safe to write to application logs?",
+            "options": [
+              "The request duration",
+              "A user's password",
+              "The request path",
+              "The response status code"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "When does a merge conflict happen?",
+            "options": [
+              "Someone else pushes to the remote while you are offline",
+              "Two branches change the same lines differently",
+              "Two branches have different names",
+              "A branch has more than 100 commits"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Who enforces CORS restrictions?",
+            "options": [
+              "The DNS server",
+              "The web browser",
+              "The database server",
+              "The operating system firewall"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the main benefit of minifying JavaScript files for production?",
+            "options": [
+              "Automatic browser compatibility",
+              "Stronger encryption of the source",
+              "Smaller files that download faster",
+              "Code that runs with fewer bugs"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In a CD pipeline, what typically happens after the build and tests pass?",
+            "options": [
+              "The app is deployed to an environment automatically",
+              "The repository is archived and made read-only for the team",
+              "All branches are deleted",
+              "The tests are rewritten"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself and tell us about the best project you have built.",
+          "cover": [
+            "Your background and what you are learning now",
+            "What the project does and who it is for",
+            "Your role and the tech stack you used",
+            "One challenge you solved and what you learned"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a clear, concise background (education or experience) relevant to web development",
+            "Explains the project's purpose and users in plain terms",
+            "States their own contribution clearly, separate from the team's",
+            "Names the stack (e.g. React, Node.js, a database) and why it was chosen",
+            "Describes a specific technical challenge and how it was solved",
+            "Reflects on a lesson learned or what they would improve"
+          ]
+        },
+        {
+          "q": "Explain, step by step, what happens from the moment you type a URL into the browser and press Enter until the page appears.",
+          "cover": [
+            "Finding the server (DNS)",
+            "Connecting and sending the request (TCP, TLS, HTTP)",
+            "What the server sends back",
+            "How the browser turns the response into a page"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "DNS lookup resolves the domain to an IP address, with caching at several levels",
+            "TCP connection and TLS handshake for HTTPS before the request is sent",
+            "HTTP request with method, headers and cookies; server or CDN returns a response with a status code",
+            "Browser parses HTML into the DOM and CSS into the CSSOM, builds the render tree",
+            "Layout and paint, with extra requests for CSS, JS, images and fonts",
+            "JavaScript execution can block parsing; mentions caching or async/defer as a bonus"
+          ]
+        },
+        {
+          "q": "How would you build a simple, secure login for a new web app? Walk us through the whole flow without writing code.",
+          "cover": [
+            "Sign-up and how passwords are stored",
+            "What happens when a user logs in",
+            "How the user stays logged in on later requests",
+            "Basic security protections"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Passwords hashed with a slow salted algorithm (bcrypt or Argon2), never stored in plain text",
+            "Login compares the hash of the submitted password with the stored hash",
+            "Creates a session or token and sends it in a cookie with HttpOnly, Secure and SameSite flags",
+            "Every request is checked on the server, and logout invalidates the session",
+            "HTTPS everywhere, input validation and generic error messages",
+            "Rate limiting or lockout against brute force; mentions password reset or MFA as a bonus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 2 (harder)",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "What is the simple interest on Rs 5000 at 8% per year for 3 years?",
+            "options": [
+              "Rs 1260",
+              "Rs 400",
+              "Rs 1000",
+              "Rs 1200"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Find the next number: 3, 7, 15, 31, 63, ?",
+            "options": [
+              "95",
+              "126",
+              "125",
+              "127"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two numbers are in the ratio 4:7 and their sum is 99. What is the larger number?",
+            "options": [
+              "36",
+              "70",
+              "63",
+              "56"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "For n = 5, how many times does the inner body run?\nfor (i = 0; i < n; i++)\n  for (j = i + 1; j < n; j++)\n    body();",
+            "options": [
+              "25",
+              "10",
+              "15",
+              "20"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the hexadecimal value 0x3C in decimal?",
+            "options": [
+              "63",
+              "60",
+              "48",
+              "312"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the value of 5 & 3 (bitwise AND)?",
+            "options": [
+              "7",
+              "1",
+              "6",
+              "8"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Pipe A fills a tank in 4 hours. Pipe B empties it in 6 hours. If both are open, how long does it take to fill the empty tank?",
+            "options": [
+              "2.4 hours",
+              "10 hours",
+              "12 hours",
+              "5 hours"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A is taller than B. C is shorter than B. D is taller than A. Who is the shortest?",
+            "options": [
+              "C",
+              "D",
+              "A",
+              "B"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An item bought for Rs 400 is sold for Rs 500. What is the profit percentage?",
+            "options": [
+              "100%",
+              "20%",
+              "25%",
+              "30%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two fair dice are rolled. What is the probability that the sum is 7?",
+            "options": [
+              "1/12",
+              "7/36",
+              "1/6",
+              "5/36"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Binary search runs on a sorted array of 1000 items. About how many comparisons are needed in the worst case?",
+            "options": [
+              "10",
+              "100",
+              "1000",
+              "500"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which number is the odd one out? 2, 3, 5, 9, 11, 13",
+            "options": [
+              "9",
+              "11",
+              "2",
+              "13"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In how many different orders can 3 people sit in a row of 3 chairs?",
+            "options": [
+              "3",
+              "9",
+              "27",
+              "6"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "How many integers from 1 to 100 (inclusive) are divisible by 3 or 5?",
+            "options": [
+              "41",
+              "47",
+              "33",
+              "53"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "\"If it rains, the match is cancelled.\" The match was not cancelled. What follows?",
+            "options": [
+              "It did not rain",
+              "The match was postponed",
+              "It may or may not have rained",
+              "It rained"
+            ],
+            "answer": 0
+          }
+        ],
+        "frontend": [
+          {
+            "q": "What does this print?\nfor (var i = 0; i < 3; i++) {\n  setTimeout(() => console.log(i), 0);\n}",
+            "options": [
+              "0 1 2",
+              "0 0 0",
+              "2 2 2",
+              "3 3 3"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the output order?\nconsole.log(1);\nsetTimeout(() => console.log(2));\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+            "options": [
+              "1 2 3 4",
+              "1 4 2 3",
+              "1 4 3 2",
+              "1 3 4 2"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does this print?\nconst o = { x: 10, get() { return this.x; } };\nconst p = { x: 20, get: o.get };\nconsole.log(p.get());",
+            "options": [
+              "TypeError",
+              "10",
+              "undefined",
+              "20"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does this print?\nconst { a = 5, b = 6 } = { a: undefined, b: null };\nconsole.log(a, b);",
+            "options": [
+              "undefined 6",
+              "5 6",
+              "5 null",
+              "undefined null"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does this print?\nconst a = { n: { v: 1 } };\nconst b = { ...a };\nb.n.v = 2;\nconsole.log(a.n.v);",
+            "options": [
+              "TypeError",
+              "1",
+              "undefined",
+              "2"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does this print?\nconsole.log([10, 1, 2].sort());",
+            "options": [
+              "[1, 10, 2]",
+              "[1, 2, 10]",
+              "[10, 2, 1]",
+              "[2, 1, 10]"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does this print?\nconsole.log([1, 2, 3, 4].reduce((a, b) => a + b, 10));",
+            "options": [
+              "20",
+              "24",
+              "\"101234\"",
+              "10"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does this print?\nasync function f() { return 5; }\nconsole.log(typeof f());",
+            "options": [
+              "\"function\"",
+              "\"object\"",
+              "\"promise\"",
+              "\"number\""
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does this print?\nfunction counter() { let c = 0; return () => ++c; }\nconst a = counter(), b = counter();\na(); a();\nconsole.log(b());",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "0"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is c after one click?\nconst [c, setC] = useState(0);\nconst onClick = () => { setC(c + 1); setC(c + 1); };",
+            "options": [
+              "It throws an error",
+              "2",
+              "0",
+              "1"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Production build, React 18+. When does the callback in useEffect(fn, []) run?",
+            "options": [
+              "Once, after the first render",
+              "Before every render",
+              "After every render",
+              "Only when the component unmounts"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A component renders <input value={name} /> with no onChange handler. What happens when the user types?",
+            "options": [
+              "React throws an error and stops rendering",
+              "The value does not change; React warns it is read-only",
+              "The value changes and the name state updates automatically",
+              "The value changes but name stays the same"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "An element matches both rules. What colour is its text?\n.a { color: red !important; }\n#b { color: blue; }",
+            "options": [
+              "purple (the colours are mixed)",
+              "red",
+              "The browser default colour",
+              "blue"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A 400px-wide flex row has three empty children with flex: 1, flex: 1 and flex: 2. How wide is the third child?",
+            "options": [
+              "200px",
+              "100px",
+              "133px",
+              "160px"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A click listener is on a <div> and another on a <button> inside it, both with default options. Clicking the button runs:",
+            "options": [
+              "Both at the same time in random order",
+              "The button's listener, then the div's",
+              "Only the button's listener",
+              "The div's listener, then the button's"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the type of x in the line return x.toFixed(1)?\nfunction f(x: string | number) {\n  if (typeof x === \"string\") return x.length;\n  return x.toFixed(1);\n}",
+            "options": [
+              "string | number",
+              "unknown",
+              "number",
+              "string"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is the main benefit of event delegation?",
+            "options": [
+              "Events stop bubbling past the parent, which speeds up all rendering",
+              "Listeners run before the page loads",
+              "One parent listener handles events for many or dynamic children",
+              "It lets events cross iframe boundaries"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A child wrapped in React.memo still re-renders whenever its parent renders. The parent passes onClick={() => save(id)}. Why?",
+            "options": [
+              "A new function is created on every render, so props differ",
+              "Arrow functions cannot be passed as props",
+              "React.memo compares props deeply and finds a change in save or id",
+              "React.memo only works on class components"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does the response header Cache-Control: no-cache mean?",
+            "options": [
+              "Only proxies may cache it, not browsers",
+              "The response may be cached and reused for one hour without checking",
+              "The browser must never store the response",
+              "The browser may store it but must revalidate before each use"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A button contains only an SVG icon. Which attribute gives it an accessible name for screen readers?",
+            "options": [
+              "aria-hidden",
+              "tabindex",
+              "aria-label",
+              "role=\"img\""
+            ],
+            "answer": 2
+          }
+        ],
+        "backend": [
+          {
+            "q": "What is the key difference between PUT and PATCH?",
+            "options": [
+              "PUT is only for files; PATCH is only for JSON",
+              "PUT replaces the whole resource; PATCH applies a partial update",
+              "PUT creates resources; PATCH deletes them",
+              "PATCH is idempotent by definition, while PUT is never idempotent"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A DELETE succeeds and the server returns no response body. Which status code fits best?",
+            "options": [
+              "410 Gone",
+              "204 No Content",
+              "201 Created",
+              "202 Accepted"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A client sends Content-Type: application/json, but the body is not valid JSON. Which status code fits best?",
+            "options": [
+              "415 Unsupported Media Type",
+              "404 Not Found",
+              "500 Internal Server Error",
+              "400 Bad Request"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A client has exceeded the API's rate limit. Which status code should be returned?",
+            "options": [
+              "503 Service Unavailable",
+              "429 Too Many Requests",
+              "408 Request Timeout",
+              "403 Forbidden"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does this query return?\nSELECT dept, COUNT(*) FROM emp\nGROUP BY dept HAVING COUNT(*) > 5;",
+            "options": [
+              "Each department with more than 5 employees, and its count",
+              "The first 5 departments",
+              "Departments whose ID is greater than 5",
+              "An error, because HAVING can only be used together with a WHERE clause"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "users LEFT JOIN orders ON orders.user_id = users.id. What happens to a user with no orders?",
+            "options": [
+              "The user appears once with NULLs in the order columns",
+              "The query fails because of the missing match",
+              "The user appears once for every order in the whole orders table",
+              "The user is left out of the result"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An API loads 50 posts, then runs one query per post to load its author (51 queries). What is the usual fix?",
+            "options": [
+              "Add a LIMIT 1 to each author query",
+              "Increase the database connection timeout",
+              "Load all authors in one query with a JOIN or WHERE id IN (...)",
+              "Run the 50 author queries one after another in a for loop with await"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A table has a composite index on (last_name, first_name). Which query benefits most from it?",
+            "options": [
+              "WHERE last_name LIKE '%ao'",
+              "WHERE first_name LIKE '%sha'",
+              "WHERE UPPER(last_name) = 'RAO'",
+              "WHERE last_name = 'Rao' AND first_name = 'Asha'"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In Node.js 20, by default, what happens on an unhandled promise rejection?",
+            "options": [
+              "The rejection is retried automatically",
+              "The process prints the error and exits",
+              "A warning is printed and the process keeps running",
+              "It is silently ignored"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why stream a 2 GB file to the client instead of reading it with fs.readFile?",
+            "options": [
+              "Streaming makes the file download over several parallel threads at once",
+              "Streaming sends it in chunks without loading it all into memory",
+              "Streams compress the file automatically",
+              "fs.readFile cannot read binary files"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is true about a standard signed JWT?",
+            "options": [
+              "It cannot carry an expiry time",
+              "It must be stored in the database to be valid",
+              "Anyone holding it can decode and read the payload",
+              "The payload is encrypted and only the server can read it"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is a key advantage of server-side sessions over self-contained JWTs?",
+            "options": [
+              "Sessions are verified on each request without any database or cache lookup",
+              "Sessions need no storage on the server",
+              "A session can be revoked instantly by deleting it on the server",
+              "Session IDs cannot be stolen"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A payment API accepts an Idempotency-Key header. What is it for?",
+            "options": [
+              "It replaces the need for authentication",
+              "It sets the order in which queued requests are processed by the server",
+              "It encrypts the payment details",
+              "Retries with the same key do not create a second charge"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the main advantage of cursor-based (keyset) pagination over OFFSET pagination?",
+            "options": [
+              "Deep pages stay fast and rows are not skipped when data changes",
+              "It needs no ORDER BY clause",
+              "It allows jumping directly to any page number without reading earlier ones",
+              "It works without any index"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is a dirty read?",
+            "options": [
+              "Reading data from a corrupted disk",
+              "Reading data without an index",
+              "Reading data another transaction has changed but not committed",
+              "Reading the same row twice in a transaction and getting the same value"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Each order row stores the customer's city. Why does normalisation advise against this?",
+            "options": [
+              "A move must update many rows, so data can become inconsistent",
+              "Text columns cannot be stored in a table that also holds foreign keys",
+              "It makes primary keys impossible",
+              "Joins become faster, which wastes CPU"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is Redis most commonly used for in a web backend?",
+            "options": [
+              "An in-memory cache or session store",
+              "Compiling TypeScript",
+              "Long-term storage of large video files",
+              "Rendering HTML templates"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In the cache-aside pattern, what happens on a cache miss?",
+            "options": [
+              "The request fails with an error until a background job has warmed the cache",
+              "The cache queries the database by itself",
+              "The app returns null to the client",
+              "The app reads from the database, then writes the value to the cache"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A route handler runs a slow synchronous loop for 3 seconds. What happens to other requests to this Node.js server?",
+            "options": [
+              "Node moves the loop to a worker thread automatically",
+              "They run normally on other threads",
+              "They wait, because the event loop is blocked",
+              "They are rejected with status 503 automatically"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Table users has 5 rows; 2 of them have email = NULL. What does SELECT COUNT(email) FROM users; return?",
+            "options": [
+              "5",
+              "NULL",
+              "2",
+              "3"
+            ],
+            "answer": 3
+          }
+        ],
+        "engineering": [
+          {
+            "q": "You need to undo a commit that is already pushed to a shared branch. Which is safest?",
+            "options": [
+              "git revert <commit>",
+              "git commit --amend",
+              "Delete the branch and re-create it",
+              "git reset --hard <commit>"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does git stash do?",
+            "options": [
+              "Pushes your uncommitted changes to a hidden branch on the remote",
+              "Saves uncommitted changes aside and cleans the working tree",
+              "Squashes the last commits into one",
+              "Deletes all untracked files"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the main rule about git rebase?",
+            "options": [
+              "Do not rebase commits others have already pulled",
+              "Only rebase on the main branch",
+              "Always rebase instead of committing",
+              "Never rebase a branch that has merge conflicts"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does git merge --no-ff feature do?",
+            "options": [
+              "Refuses to merge if there are conflicts",
+              "Merges the work but squashes away the feature branch commit history",
+              "Always creates a merge commit, even if fast-forward is possible",
+              "Merges only the latest commit of feature"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "How does a CSRF attack work?",
+            "options": [
+              "An attacker injects SQL through a form field",
+              "An attacker intercepts traffic on public Wi-Fi",
+              "An attacker injects JavaScript into the page and reads the session cookies",
+              "Another site makes the victim's browser send a request with their cookies"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In a React app, which is the most likely source of an XSS bug?",
+            "options": [
+              "Rendering user input with dangerouslySetInnerHTML",
+              "Passing user input as a prop",
+              "Rendering user input as {text} in JSX",
+              "Storing user input in useState"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "When does a browser send a CORS preflight OPTIONS request?",
+            "options": [
+              "Only for GET requests to images",
+              "Before every same-origin request",
+              "Before a cross-origin request with methods or headers beyond simple ones",
+              "Only after the server has already returned an error for the real request"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A server replies with Access-Control-Allow-Origin: * to a fetch sent with credentials: \"include\". What happens?",
+            "options": [
+              "The server receives no request at all",
+              "The browser retries without cookies",
+              "The response is allowed with cookies",
+              "The browser blocks the response"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You accidentally pushed an API key to a public repository. What should you do first?",
+            "options": [
+              "Delete the file in a new commit",
+              "Revoke and rotate the key",
+              "Add the file to .gitignore",
+              "Make the repository private"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You unit test a function that calls a third-party payment API. What should you do with the API?",
+            "options": [
+              "Run the test only in production",
+              "Replace it with a mock or stub",
+              "Skip testing that function",
+              "Call the real API with a real card"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is an example of an integration test?",
+            "options": [
+              "Checking code style with a linter",
+              "Testing a pure formatDate function with a fixed list of example inputs",
+              "Calling an API endpoint that reads from a real test database",
+              "Measuring bundle size"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is a flaky test?",
+            "options": [
+              "A test that always fails",
+              "A test that is too slow",
+              "A test that passes or fails randomly without code changes",
+              "A test with no assertions"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In a Node Dockerfile, why copy package*.json and run npm ci before copying the rest of the source?",
+            "options": [
+              "It removes devDependencies automatically",
+              "npm ci cannot run once the application source files are in the image",
+              "It makes the final image run as a non-root user",
+              "The dependency layer stays cached when only source code changes"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In Next.js, which environment variable is available in browser code?",
+            "options": [
+              "PUBLIC_API_URL",
+              "API_URL",
+              "REACT_APP_API_URL",
+              "NEXT_PUBLIC_API_URL"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does docker run -p 8080:3000 my-app do?",
+            "options": [
+              "Maps host port 8080 to container port 3000",
+              "Maps host port 3000 to container port 8080",
+              "Limits the container to 8080 MB of memory",
+              "Starts two containers on ports 8080 and 3000"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A dashboard shows p95 latency = 800 ms. What does that mean?",
+            "options": [
+              "95% of requests finished in 800 ms or less",
+              "5% of requests finished in 800 ms or less",
+              "95 requests took 800 ms each",
+              "The average request took 800 ms"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is a blue-green deployment?",
+            "options": [
+              "Splitting the database into two halves that each serve half the users",
+              "Two identical environments; traffic switches to the new one",
+              "Deploying only on weekdays",
+              "Running tests in two colours of terminal"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does a server's TLS certificate mainly prove?",
+            "options": [
+              "That the user's password is correct",
+              "That the site loads quickly",
+              "That the server has no vulnerabilities",
+              "That a trusted CA verified it controls the domain"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does git cherry-pick <commit> do?",
+            "options": [
+              "Deletes that commit from history",
+              "Moves the current branch pointer back to that commit, dropping later ones",
+              "Applies that commit's changes onto the current branch",
+              "Shows who wrote that commit"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does the Largest Contentful Paint (LCP) metric measure?",
+            "options": [
+              "The time until all JavaScript on the page has finished downloading",
+              "When the largest visible content element is rendered",
+              "How often the layout shifts",
+              "The total size of all images on the page"
+            ],
+            "answer": 1
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself and describe the hardest bug you have fixed.",
+          "cover": [
+            "A short background on yourself",
+            "What the bug was and how it showed up",
+            "How you found the root cause",
+            "The fix and how you stopped it coming back"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a brief, relevant background and current focus",
+            "Describes the symptom and its impact on users clearly",
+            "Explains a methodical approach: reproducing, narrowing down, using logs, debugger or git bisect",
+            "Identifies a real root cause rather than a lucky workaround",
+            "Describes the fix and verification, e.g. a regression test or monitoring",
+            "Reflects on a lesson that changed how they work"
+          ]
+        },
+        {
+          "q": "A page that used to load quickly is now slow in production. How would you investigate and fix it?",
+          "cover": [
+            "How you confirm and measure the slowness",
+            "How you tell frontend from backend causes",
+            "Tools and data you would look at",
+            "Likely fixes and how you verify them"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Reproduces and measures first: real-user metrics, Lighthouse or browser DevTools, comparing before and after",
+            "Checks what changed recently: deployments, data growth, traffic, third-party scripts",
+            "Uses the Network tab and waterfall to split slow server response from heavy assets or render work",
+            "Backend: APM traces, slow-query logs, EXPLAIN, missing indexes, N+1 queries",
+            "Frontend: bundle size, uncompressed or uncached assets, large images, render-blocking scripts",
+            "Fixes one thing at a time, verifies with metrics, and adds monitoring or alerts"
+          ]
+        },
+        {
+          "q": "Design a REST API for an online shop's product catalogue and shopping cart. Explain the endpoints and key decisions without writing code.",
+          "cover": [
+            "Resources and endpoints with HTTP methods",
+            "Status codes and error responses",
+            "Pagination, filtering and search",
+            "Authentication and validation"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Resource-based URLs, e.g. GET /products, GET /products/{id}, POST /cart/items, DELETE /cart/items/{id}",
+            "Correct methods and status codes: 200, 201, 204, 400, 401, 404, 409",
+            "Pagination (limit with cursor or page), filtering and sorting via query parameters",
+            "Authentication for cart actions; validation of quantities and stock on the server",
+            "Consistent JSON error format and versioning strategy",
+            "Mentions caching of product reads or idempotent cart updates as a bonus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 3 (hardest)",
+      "mcq": {
+        "aptitude": [
+          {
+            "q": "Find the next number: 1, 4, 27, 256, ?",
+            "options": [
+              "3125",
+              "625",
+              "1024",
+              "2048"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A price is raised by 25%. By what percentage must the new price be cut to get back to the original?",
+            "options": [
+              "25%",
+              "20%",
+              "15%",
+              "22.5%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "f(0) returns 1; for n > 0, f(n) returns f(n-1) + f(n-1). Counting the first call, how many calls does f(3) make in total?",
+            "options": [
+              "7",
+              "8",
+              "15",
+              "16"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "How many times does the loop body run?\nfor (let i = 1; i < 100; i *= 2) { ... }",
+            "options": [
+              "8",
+              "6",
+              "7",
+              "50"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "For a positive integer x, what does (x & (x - 1)) === 0 tell you?",
+            "options": [
+              "x is odd",
+              "x is a power of two",
+              "x is even",
+              "x is a multiple of 4"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "How many 1-bits are there in the binary form of (255 XOR 15)?",
+            "options": [
+              "3",
+              "8",
+              "4",
+              "6"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In 8-bit two's complement, what value does 11111110 represent?",
+            "options": [
+              "-1",
+              "-2",
+              "254",
+              "-126"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the angle between the hour and minute hands of a clock at 3:30?",
+            "options": [
+              "75 degrees",
+              "105 degrees",
+              "60 degrees",
+              "90 degrees"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "20 litres of a solution is 30% acid. How many litres of water must be added to make it 20% acid?",
+            "options": [
+              "12 litres",
+              "5 litres",
+              "10 litres",
+              "6 litres"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A fair coin is tossed 3 times. What is the probability of getting at least one head?",
+            "options": [
+              "3/8",
+              "7/8",
+              "1/2",
+              "3/4"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "10 people are at a meeting and each shakes hands once with every other person. How many handshakes take place?",
+            "options": [
+              "45",
+              "90",
+              "100",
+              "50"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Each person either always tells the truth or always lies. A says: \"B is a liar.\" B says: \"A and I are both liars.\" What are they?",
+            "options": [
+              "A tells the truth, B lies",
+              "Both tell the truth",
+              "Both lie",
+              "A lies, B tells the truth"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A car goes from P to Q at 60 km/h and returns along the same road at 40 km/h. What is its average speed for the round trip?",
+            "options": [
+              "52 km/h",
+              "50 km/h",
+              "45 km/h",
+              "48 km/h"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the time complexity?\nfor (i = 0; i < n; i++)\n  for (j = 1; j < n; j *= 2)\n    work();",
+            "options": [
+              "O(n^2)",
+              "O(log n)",
+              "O(n)",
+              "O(n log n)"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Today is Wednesday. What day of the week will it be 100 days from today?",
+            "options": [
+              "Wednesday",
+              "Thursday",
+              "Saturday",
+              "Friday"
+            ],
+            "answer": 3
+          }
+        ],
+        "frontend": [
+          {
+            "q": "What is the output order?\nasync function a() {\n  console.log(1); await null; console.log(2);\n}\na();\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+            "options": [
+              "4 1 2 3",
+              "1 4 3 2",
+              "1 4 2 3",
+              "1 2 4 3"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Starting at 0, what does count show after 5 seconds?\nuseEffect(() => {\n  const id = setInterval(() => setCount(count + 1), 1000);\n  return () => clearInterval(id);\n}, []);",
+            "options": [
+              "It keeps increasing but skips values",
+              "0",
+              "1",
+              "5"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A list of rows, each with its own text input, uses key={index}. A new item is inserted at the top. What goes wrong?",
+            "options": [
+              "Every row unmounts and remounts on each render, so all inputs lose focus",
+              "React throws a duplicate key error",
+              "Nothing; index keys are always safe",
+              "Typed input values stay at their positions and end up on the wrong items"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "When does wrapping a handler in useCallback actually help?",
+            "options": [
+              "When it is passed to a memoised child or used as an effect dependency",
+              "When the component has no state",
+              "When the function is defined at module level, outside of any component",
+              "Always; it makes every function run faster"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does this print?\nclass A {\n  v = 1;\n  get() { return this.v; }\n}\nconst g = new A().get;\ntry { console.log(g()); } catch { console.log(\"err\"); }",
+            "options": [
+              "1",
+              "err",
+              "null",
+              "undefined"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does this print?\nconst o = { b: 1, 2: 1, a: 1, 1: 1 };\nconsole.log(Object.keys(o).join());",
+            "options": [
+              "1,2,b,a",
+              "b,2,a,1",
+              "a,b,1,2",
+              "b,a,1,2"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does this print?\nconst a = Array(3).map(() => 1);\nconsole.log(a[0], a.length);",
+            "options": [
+              "1 3",
+              "undefined 0",
+              "undefined 3",
+              "1 0"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Promise.all([p1, p2, p3]): p2 rejects after 1 s; p1 and p3 resolve after 3 s. How does Promise.all settle?",
+            "options": [
+              "It resolves after 3 s with undefined for p2",
+              "It rejects after 3 s, once all have settled",
+              "It resolves with the results of p1 and p3 only",
+              "It rejects after about 1 s with p2's reason"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two block siblings in normal flow: the first has margin-bottom: 20px, the second margin-top: 30px. How large is the gap between them?",
+            "options": [
+              "20px",
+              "50px",
+              "25px",
+              "30px"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A parent has position: relative; z-index: 1. Its child has z-index: 9999. An overlapping sibling of the parent has position: relative; z-index: 2. Why is the child drawn below the sibling?",
+            "options": [
+              "z-index values above 999 are ignored",
+              "The parent forms a stacking context that caps the child",
+              "The child needs position: fixed or absolute for its z-index to work",
+              "Siblings are always drawn above nested elements"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "An 800px grid has grid-template-columns: 200px 1fr 2fr, no gap and empty cells. How wide is the third column?",
+            "options": [
+              "300px",
+              "400px",
+              "200px",
+              "533px"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "React 18 with createRoot: two setState calls run inside one setTimeout callback. How many re-renders happen?",
+            "options": [
+              "It depends on the browser",
+              "1",
+              "2",
+              "0"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In the Next.js App Router, which is true of a Server Component (no \"use client\")?",
+            "options": [
+              "It must fetch data through the browser's fetch",
+              "It cannot use useState or useEffect",
+              "It can attach onClick handlers directly",
+              "It runs in the browser after hydration"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "How does useLayoutEffect differ from useEffect?",
+            "options": [
+              "It runs before the component renders",
+              "It runs only on the server",
+              "It runs after DOM updates but before the browser paints",
+              "It runs after the browser has painted, deferred like a setTimeout"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does TypeScript do with this code?\nlet v: unknown = getData();\nv.toUpperCase();",
+            "options": [
+              "Reports an error until v is narrowed",
+              "Compiles; fails only at runtime if v is not a string",
+              "Compiles, because unknown behaves like any",
+              "Infers v as string and compiles"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the type of roles?\nconst roles = [\"admin\", \"user\"] as const;",
+            "options": [
+              "(\"admin\" | \"user\")[]",
+              "string[]",
+              "readonly [\"admin\", \"user\"]",
+              "readonly string[]"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What does this print?\nconsole.log([NaN].includes(NaN), [NaN].indexOf(NaN));",
+            "options": [
+              "true -1",
+              "false 0",
+              "false -1",
+              "true 0"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What happens?\nlet x = 1;\n{\n  console.log(x);\n  let x = 2;\n}",
+            "options": [
+              "It prints 1",
+              "It prints undefined",
+              "It prints 2",
+              "ReferenceError"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is the best caching header for app.3f9a2c.js, whose file name changes whenever its content changes?",
+            "options": [
+              "Cache-Control: public, max-age=31536000, immutable",
+              "Cache-Control: no-store",
+              "Cache-Control: no-cache, must-revalidate, max-age=0",
+              "Cache-Control: max-age=0"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A <div> is used as a custom button. What does it need to be accessible to keyboard and screen reader users?",
+            "options": [
+              "Only an onclick handler plus cursor: pointer and a hover style",
+              "Only a title attribute",
+              "Only aria-hidden=\"true\"",
+              "role=\"button\", tabindex=\"0\" and Enter/Space key handling"
+            ],
+            "answer": 3
+          }
+        ],
+        "backend": [
+          {
+            "q": "In a CommonJS Node.js script, what is the output order?\nPromise.resolve().then(() => console.log(\"p\"));\nprocess.nextTick(() => console.log(\"n\"));\nconsole.log(\"s\");",
+            "options": [
+              "s p n",
+              "s n p",
+              "p n s",
+              "n s p"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which statement about idempotency is correct?",
+            "options": [
+              "PUT and DELETE are idempotent; PATCH is not guaranteed to be",
+              "POST is idempotent if the body is the same",
+              "DELETE is not idempotent, because a second call on it returns 404",
+              "GET is idempotent only when cached"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A user saves their profile, reloads at once and sees the old data. Reads go to a read replica. What is the likely cause and fix?",
+            "options": [
+              "The write failed silently; retry it in a loop until the new data shows up",
+              "The index is missing; add one on user ID",
+              "Browser cookies expired; extend the session",
+              "Replication lag; read the user's own data from the primary after writes"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A client sends PUT with If-Match: \"v7\", but the resource's current ETag is \"v8\". Which status should the server return?",
+            "options": [
+              "409 Conflict",
+              "428 Precondition Required",
+              "412 Precondition Failed",
+              "304 Not Modified"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "With optimistic locking, UPDATE items SET qty = ?, version = version + 1 WHERE id = ? AND version = ? affects 0 rows. What does it mean?",
+            "options": [
+              "The database is down",
+              "Another transaction holds a SELECT ... FOR UPDATE lock on it",
+              "Someone else updated the row first; reload and retry",
+              "The update succeeded but was not logged"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two requests both read balance = 100, then each writes balance - 10. The final balance is 90. What is the best fix?",
+            "options": [
+              "Cache the balance in Redis",
+              "UPDATE accounts SET balance = balance - 10 WHERE id = ?",
+              "Read the balance twice and write only if both reads agree",
+              "Add an index on the balance column"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "95% of rows have is_active = true. Why might the planner ignore an index on is_active for WHERE is_active = true?",
+            "options": [
+              "Reading most rows by sequential scan is cheaper than via the index",
+              "Indexes are always ignored when a WHERE clause compares to a constant",
+              "The index is only used for ORDER BY",
+              "Indexes never work on boolean columns"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "There is a B-tree index on email. Why can't WHERE LOWER(email) = 'a@b.com' use it?",
+            "options": [
+              "Equality checks cannot use indexes",
+              "B-tree indexes cannot be built on text columns, only on numbers and dates",
+              "LOWER() forces a table lock",
+              "The index stores email, not LOWER(email); an expression index is needed"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A server verifies JWTs using whatever algorithm the token's header names. Why is this dangerous?",
+            "options": [
+              "It makes tokens expire immediately",
+              "Each token gets too large to fit in a cookie or an Authorization header",
+              "An attacker can pick alg none or switch RS256 to HS256 to forge tokens",
+              "It disables HTTPS for the request"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Where is the safest place for a browser app to keep a long-lived refresh token?",
+            "options": [
+              "A cookie readable by JavaScript",
+              "An HttpOnly, Secure, SameSite cookie",
+              "localStorage",
+              "sessionStorage"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A cookie is set with SameSite=Lax. On which cross-site request does the browser send it?",
+            "options": [
+              "An <img> tag on another site that loads an image from your domain",
+              "A form POST submitted from another site",
+              "A top-level GET navigation via a link from another site",
+              "A fetch() call from another site's script"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Piping a big file to a slow client, writable.write() returns false. What should your code do?",
+            "options": [
+              "Keep writing; Node buffers it all without limit or cost",
+              "Stop writing until the 'drain' event fires",
+              "Close the stream and start again",
+              "Switch to fs.readFileSync"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A popular cache key expires and thousands of requests miss at once, overloading the database. What is this and a fix?",
+            "options": [
+              "Write-back failure; always write to the cache first, then the database next",
+              "Cache poisoning; validate cached values",
+              "Cache penetration; block unknown keys",
+              "Cache stampede; let one request rebuild while others wait or get stale data"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is a key property of the token bucket rate-limiting algorithm?",
+            "options": [
+              "It allows bursts up to the bucket size while enforcing an average rate",
+              "It limits the size of request bodies",
+              "It strictly allows one request per fixed time slot and never any bursts",
+              "It resets all counters at the start of each minute only"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Keyset pagination uses ORDER BY created_at DESC, id DESC and WHERE (created_at, id) < (?, ?). Why include id?",
+            "options": [
+              "It allows jumping to any page number",
+              "It is required syntax for ORDER BY DESC",
+              "It breaks ties between equal timestamps so rows are not skipped or repeated",
+              "It makes the database return extra rows on every page when timestamps match"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What happens with this query?\nSELECT dept, AVG(salary) FROM emp\nWHERE AVG(salary) > 5000\nGROUP BY dept;",
+            "options": [
+              "Error: aggregates are not allowed in WHERE; use HAVING",
+              "It returns only the departments whose average is above 5000",
+              "It returns every department, ignoring the filter",
+              "It returns employees earning above 5000"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Table t has rows with col = 1, 2 and 3. What does SELECT * FROM t WHERE col NOT IN (1, NULL); return?",
+            "options": [
+              "Only the row with 1",
+              "No rows",
+              "All three rows",
+              "The rows with 2 and 3"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In MongoDB, a blog post can collect millions of comments. How should comments be stored?",
+            "options": [
+              "In a separate collection that references the post ID",
+              "As one string field holding all comments",
+              "As an array of comment objects embedded inside the post document",
+              "In the post's _id field"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A Node.js route runs a CPU-heavy image transform written in plain JavaScript and blocks other requests. What is the best fix?",
+            "options": [
+              "Increase the HTTP keep-alive timeout",
+              "Wrap the transform in an async function and await it in the route",
+              "Run it inside a Promise .then callback",
+              "Move the work to worker threads or a background job queue"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A browser sends If-None-Match: \"abc\" and the resource's ETag is still \"abc\". What should the server respond?",
+            "options": [
+              "412 Precondition Failed",
+              "204 No Content",
+              "200 OK with the full body",
+              "304 Not Modified with no body"
+            ],
+            "answer": 3
+          }
+        ],
+        "engineering": [
+          {
+            "q": "What does git reset --soft HEAD~1 do?",
+            "options": [
+              "Undoes the last commit and keeps its changes staged",
+              "Deletes the last commit and its changes",
+              "Unstages files but keeps the commit",
+              "Creates a new commit that reverses the changes of the last one"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "During git rebase you fix a conflict in a file. What do you run next?",
+            "options": [
+              "git commit -m \"fix\", then git push",
+              "git add <file>, then git rebase --continue",
+              "git merge --continue",
+              "git rebase --skip"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You ran git reset --hard and lost a local commit. Which command helps find it?",
+            "options": [
+              "git reflog",
+              "git status",
+              "git stash pop",
+              "git log --remote"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is git bisect used for?",
+            "options": [
+              "Comparing two branches side by side to list the commits that differ",
+              "Binary-searching history to find the commit that introduced a bug",
+              "Splitting a large commit into two",
+              "Dividing a repository into two"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why is git push --force-with-lease safer than --force?",
+            "options": [
+              "It asks other developers on the repository to approve the push first",
+              "It only rewrites your local history",
+              "It refuses if the remote has commits you have not fetched",
+              "It keeps a backup branch on the remote"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "How does a Content-Security-Policy header reduce XSS risk?",
+            "options": [
+              "It encrypts all page content",
+              "It restricts where scripts may load from and blocks inline scripts",
+              "It hides cookies from the server",
+              "It validates and escapes all form input on the server before saving"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A feature fetches any user-supplied URL from the server. What is the main risk?",
+            "options": [
+              "Clickjacking, because the page could be framed by another website",
+              "CSRF on the login form",
+              "A slower page for that user only",
+              "SSRF: reaching internal services or cloud metadata endpoints"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which is a good practice for password-reset tokens?",
+            "options": [
+              "Valid until the user logs in again, so they can reuse it",
+              "The user ID encoded in Base64",
+              "Random, single-use, short expiry, stored hashed",
+              "Sent in the URL of a plain HTTP link"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which header defends against clickjacking?",
+            "options": [
+              "Content-Security-Policy: frame-ancestors 'self'",
+              "X-Content-Type-Options: nosniff",
+              "Cache-Control: no-store",
+              "Access-Control-Allow-Origin: *"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Why does the testing pyramid recommend fewer end-to-end tests than unit tests?",
+            "options": [
+              "E2E tests cannot find real bugs that unit tests miss",
+              "Unit tests cover the UI better",
+              "E2E tests cannot run in CI",
+              "E2E tests are slower, costlier and more brittle"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What does 100% line coverage tell you?",
+            "options": [
+              "Every line ran during tests, not that behaviour is correct",
+              "The tests run in under one second",
+              "Every edge case and every error path in the code has been tested",
+              "The code has no bugs"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the main benefit of a multi-stage Docker build?",
+            "options": [
+              "Builds run without a Dockerfile",
+              "The image runs on any CPU without changes",
+              "Containers start on multiple hosts",
+              "A smaller final image without build tools"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Before killing a container, the orchestrator sends SIGTERM. What should a Node.js server do?",
+            "options": [
+              "Restart itself immediately",
+              "Exit immediately with code 0 without closing any open connections",
+              "Stop accepting requests, finish in-flight ones, then exit",
+              "Ignore it and wait for SIGKILL"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Why build one artifact and promote it from staging to production?",
+            "options": [
+              "It makes builds run faster in production",
+              "It allows skipping tests in staging",
+              "It removes the need for environment variables",
+              "What was tested is exactly what gets deployed"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is a canary release?",
+            "options": [
+              "Testing only on developer machines",
+              "Releasing to all users at once and rolling back only if errors appear",
+              "Sending a small share of traffic to the new version first",
+              "Deploying only at night"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Why add a request or correlation ID to every log line?",
+            "options": [
+              "To make log files smaller",
+              "To trace one request across services and log lines",
+              "To replace error monitoring",
+              "To encrypt log messages"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does the Strict-Transport-Security (HSTS) header do?",
+            "options": [
+              "Tells browsers to use only HTTPS for the domain for a set time",
+              "Renews the TLS certificate automatically before it reaches its expiry",
+              "Encrypts cookies on the server",
+              "Blocks all cross-origin requests"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A 400 KB charting library is used on one admin page but ships in the main bundle. What is the best fix?",
+            "options": [
+              "Minify it a second time",
+              "Move it to devDependencies",
+              "Lazy-load it with a dynamic import on that page",
+              "Load it from a CDN on every page"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Why is ENV API_KEY=abc123 in a Dockerfile a bad idea?",
+            "options": [
+              "Docker cannot read environment variables",
+              "The key is baked into the image and visible to anyone with it",
+              "It makes the image fail to build",
+              "Environment variables set in a Dockerfile are erased when it starts"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why commit package-lock.json and use npm ci in CI?",
+            "options": [
+              "It makes npm skip security checks",
+              "It removes the need for package.json",
+              "It lets CI pick up newer minor versions of packages automatically",
+              "Builds install the exact same dependency versions"
+            ],
+            "answer": 3
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Introduce yourself and describe a technical decision you got wrong. What happened, and what did you learn?",
+          "cover": [
+            "A short background on yourself",
+            "The decision, its context and why you made it",
+            "How you realised it was wrong and its impact",
+            "How you fixed it and what you do differently now"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a brief, relevant background and current level of responsibility",
+            "Describes a real technical decision with its context and constraints",
+            "Explains the reasoning at the time honestly, without blaming others",
+            "Describes how the problem surfaced and its concrete impact",
+            "Explains the recovery or migration path taken",
+            "States a specific lesson that changed their process (e.g. prototypes, ADRs, measuring first)"
+          ]
+        },
+        {
+          "q": "Design an API that lets users upload very large files (up to 5 GB) reliably over unstable connections. Explain the flow and trade-offs without writing code.",
+          "cover": [
+            "How the upload flows from client to storage",
+            "Handling failures, retries and resuming",
+            "Security, validation and limits",
+            "Processing after upload and tracking status"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Avoids streaming 5 GB through the app server: issues pre-signed URLs for direct upload to object storage",
+            "Chunked or multipart upload so failed parts are retried and uploads can resume",
+            "An init endpoint creates an upload record; a complete endpoint verifies parts and checksums",
+            "Auth and authorisation, size and type limits, expiring URLs, malware scanning",
+            "Asynchronous post-processing via a queue with status the client can poll or receive by webhook",
+            "Cleans up abandoned uploads and discusses cost, progress reporting and idempotent retries"
+          ]
+        },
+        {
+          "q": "Under heavy load, your checkout endpoint sometimes charges customers twice and inventory goes negative. How would you diagnose and fix this?",
+          "cover": [
+            "How you would confirm and reproduce the issue",
+            "The likely root causes",
+            "Fixes for the double charges",
+            "Fixes for inventory consistency"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Uses logs, traces and request IDs to find duplicate requests and correlate them with retries or timeouts",
+            "Identifies race conditions: concurrent read-modify-write of stock, client or gateway retries, double clicks",
+            "Idempotency keys stored with a unique constraint so a retried checkout returns the original result",
+            "Atomic conditional updates (stock = stock - 1 WHERE stock > 0), row locks or optimistic locking inside a transaction",
+            "Handles the payment provider correctly: its idempotency support and reconciling with webhooks",
+            "Adds load or concurrency tests, monitoring and alerts, and a plan to refund affected customers"
+          ]
+        }
+      ]
+    }
+  ]
+}

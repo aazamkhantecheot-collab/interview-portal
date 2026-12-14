@@ -1,0 +1,2493 @@
+{
+  "role": "Team Lead",
+  "title": "Team Lead assessment",
+  "maxAttempts": 3,
+  "passPercent": 60,
+  "videoAfterSection": 2,
+  "thinkSeconds": 20,
+  "sections": [
+    {
+      "key": "reasoning",
+      "name": "Reasoning and numbers",
+      "seconds": 45,
+      "count": 15
+    },
+    {
+      "key": "people",
+      "name": "Managing people",
+      "seconds": 30,
+      "count": 20
+    },
+    {
+      "key": "delivery",
+      "name": "Planning and delivery",
+      "seconds": 40,
+      "count": 20
+    },
+    {
+      "key": "judgement",
+      "name": "Communication and judgement",
+      "seconds": 40,
+      "count": 20
+    }
+  ],
+  "levels": [
+    {
+      "name": "Level 1",
+      "mcq": {
+        "reasoning": [
+          {
+            "q": "A team of 6 editors each edits 8 articles per day. How many articles does the team edit in a 5-day week?",
+            "options": [
+              "200",
+              "48",
+              "280",
+              "240"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Out of 400 records checked, 12 had errors. What is the error rate?",
+            "options": [
+              "3%",
+              "12%",
+              "4%",
+              "1.2%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "The SLA requires 95% of tickets to be resolved within 24 hours. Last week 380 of 400 tickets met this. What is the result?",
+            "options": [
+              "Missed (90%)",
+              "Missed (94%)",
+              "Met (97%)",
+              "Met (95%)"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "One processor completes 15 forms per hour. How many hours will 5 processors working together need to complete 450 forms?",
+            "options": [
+              "9 hours",
+              "6 hours",
+              "5 hours",
+              "30 hours"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Four team members scored 96%, 92%, 98% and 94% on accuracy audits. What is their average score?",
+            "options": [
+              "95%",
+              "96%",
+              "97%",
+              "94%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Daily team output rose from 200 items to 250 items. What is the percentage increase?",
+            "options": [
+              "20%",
+              "50%",
+              "25%",
+              "125%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A batch of 1,200 pages must be finished in 4 days. Each editor completes 50 pages per day. What is the minimum number of editors needed?",
+            "options": [
+              "5",
+              "6",
+              "4",
+              "8"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Rule: every file approved by QC is published. File X has not been published. Which statement must be true?",
+            "options": [
+              "File X will be published tomorrow",
+              "File X was not approved by QC",
+              "File X contains errors",
+              "File X failed its QC check"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A task takes 12 minutes. How many complete tasks can one person finish in a 7.5-hour shift with no breaks?",
+            "options": [
+              "40",
+              "35",
+              "37",
+              "38"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team has 10 members and 2 are on leave today. What percentage of the team is available?",
+            "options": [
+              "20%",
+              "75%",
+              "80%",
+              "85%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Items completed: Mon 120, Tue 150, Wed 90, Thu 140. On how many of these days was output above the 4-day average?",
+            "options": [
+              "2",
+              "4",
+              "3",
+              "1"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Working hours are 09:00 to 17:00. A job arrives at 10:00 with an 8-working-hour turnaround. When is it due?",
+            "options": [
+              "09:00 the next working day",
+              "10:00 the next working day",
+              "18:00 the same day",
+              "17:00 the same day"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The backlog was 500 items in week 1, 450 in week 2 and 400 in week 3. If this trend continues, in which week will it reach 200?",
+            "options": [
+              "Week 8",
+              "Week 5",
+              "Week 6",
+              "Week 7"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A team costs 2,000 per day to run and produces 400 items per day. What is the cost per item?",
+            "options": [
+              "4",
+              "8",
+              "5",
+              "0.2"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team of 16 has editors and checkers in the ratio 3:1. How many checkers are there?",
+            "options": [
+              "4",
+              "5",
+              "3",
+              "12"
+            ],
+            "answer": 0
+          }
+        ],
+        "people": [
+          {
+            "q": "In their first week, a new team member keeps making the same formatting error. What is the best first step?",
+            "options": [
+              "Show them the standard again and check they understand it",
+              "Move them to simpler work",
+              "Quietly correct their errors yourself until they settle in",
+              "Record it formally as a first-stage performance issue"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the main purpose of a regular one-on-one meeting with a team member?",
+            "options": [
+              "To check their attendance and timekeeping record",
+              "To review the team's daily volume figures",
+              "To hand out next week's task list",
+              "To discuss their progress, concerns and support needs"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "When giving corrective feedback, it is usually best to:",
+            "options": [
+              "Raise it in the team meeting so that everyone can learn from it",
+              "Save it for the annual review",
+              "Describe the specific behaviour and its impact, in private",
+              "Comment on the person's general attitude to work"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member is skilled and confident at a task. Which approach fits best when you assign it?",
+            "options": [
+              "Ask for a progress update every hour",
+              "Do it yourself because it will be quicker",
+              "Give them detailed step-by-step instructions to avoid any mistakes",
+              "Agree the outcome and deadline, then let them run it"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two team members start arguing loudly on the floor about who should handle a file. What should you do first?",
+            "options": [
+              "Report both of them to HR straight away",
+              "Let them sort it out between themselves",
+              "Take it off the floor and hear both sides",
+              "Give the file to a third person so the argument ends"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member beat their target this month through extra effort. What is the best way to recognise this?",
+            "options": [
+              "Send a general 'great job, everyone' email",
+              "Make a note to mention it at their next appraisal",
+              "Reward them with more work",
+              "Give timely praise that names what they did well"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is most important for a new joiner on their first day?",
+            "options": [
+              "Tool access, so they can start learning by trial and error",
+              "A clear role outline, a buddy and key process guides",
+              "A full production target from the first hour",
+              "A list of every past client complaint to read through"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A normally punctual team member has been late several times this week. What is the best approach?",
+            "options": [
+              "Ask privately if something is going on, and listen",
+              "Say nothing unless it carries on for months",
+              "Issue a written warning so the standard is clear",
+              "Announce a stricter lateness rule to the whole team"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which of these goals is written in a SMART way?",
+            "options": [
+              "Work much harder on accuracy this year",
+              "Reach 98% audit accuracy by 31 March",
+              "Become the best editor in the team",
+              "Improve my work quality soon"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A team member asks you for a pay rise that you cannot approve yourself. What is the best response?",
+            "options": [
+              "Suggest they take it up with HR directly, without your involvement",
+              "Listen, explain the process and raise it with your manager",
+              "Tell them it is impossible and close the topic",
+              "Promise the raise so that they stay motivated"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Coaching a team member mainly involves:",
+            "options": [
+              "Asking questions that help them find their own solutions",
+              "Ranking them against peers",
+              "Doing the task yourself while they watch and take notes",
+              "Telling them exactly what to do and checking they did it"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Weekend overtime is needed for a month. Which way of allocating it is fairest?",
+            "options": [
+              "Give it to whoever volunteers first each week",
+              "A transparent rota the whole team can see",
+              "Assign it to the newest team members",
+              "Offer it first to the people you trust most to deliver"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is the strongest early sign that a team member may be thinking of leaving?",
+            "options": [
+              "Asking for training on a new tool",
+              "Taking a holiday that was planned months ago",
+              "Questioning a process in a meeting",
+              "A sudden drop in engagement and contribution"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In the SBI feedback model, what does SBI stand for?",
+            "options": [
+              "Strength, Behaviour, Improvement",
+              "Summary, Background, Issue",
+              "Situation, Background, Improvement",
+              "Situation, Behaviour, Impact"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You have just been promoted to lead the team you used to work in as a peer. What is the best first step?",
+            "options": [
+              "Talk openly with each person about how things will change",
+              "Make big changes at once to show your authority",
+              "Keep every relationship exactly as it was before",
+              "Step back from friendly contact with former peers to stay neutral"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A team member's honest mistake reached the client. How should you handle it with the team member?",
+            "options": [
+              "Review what happened, fix it together, agree prevention",
+              "Take them off the client account until the client is satisfied",
+              "Say nothing so they do not feel upset",
+              "Tell the client which person made the mistake"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A process change goes live next week. What is the best way to prepare the team?",
+            "options": [
+              "Email the full details on the morning it goes live",
+              "Let people learn as errors come up",
+              "Train everyone before go-live and share a quick guide",
+              "Train only the senior members and let them pass it on"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member tells you they feel overwhelmed by their workload. What should you do first?",
+            "options": [
+              "Remind them that everyone is busy right now",
+              "Ask a colleague to keep an eye on them",
+              "Review their tasks with them and reset priorities",
+              "Take every task away from them immediately so they can recover"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which is NOT a good practice for one-on-one meetings?",
+            "options": [
+              "Holding them at a regular, agreed time",
+              "Letting the team member add their own agenda items",
+              "Cancelling them whenever the team is busy",
+              "Following up on actions agreed last time"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Situational leadership says a leader's style should mainly depend on:",
+            "options": [
+              "The overall size of the organisation",
+              "The person's skill and commitment for the task",
+              "The leader's preferred style",
+              "The person's length of service"
+            ],
+            "answer": 1
+          }
+        ],
+        "delivery": [
+          {
+            "q": "Using an urgent/important matrix, what should you do with a task that is both urgent and important?",
+            "options": [
+              "Drop it from the list",
+              "Do it now",
+              "Delegate it and stop tracking it",
+              "Schedule it for next week"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In operations reporting, what does turnaround time (TAT) measure?",
+            "options": [
+              "Total hours the team worked in a week",
+              "Number of items completed per hour",
+              "Percentage of items delivered without any errors",
+              "Time from receiving a job to delivering it"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "At 2 pm you realise your team will miss a deadline due tomorrow morning. What is the best action?",
+            "options": [
+              "Prepare to blame the client's late input",
+              "Keep quiet and push the team to catch up overnight",
+              "Deliver what is ready without mentioning the gap",
+              "Alert your manager now with a recovery plan"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Why do many teams check a sample of work instead of checking 100% of it?",
+            "options": [
+              "It removes the need to train the team",
+              "Clients always prefer fewer quality checks on their work",
+              "It guarantees that no errors reach the client",
+              "It gives a reliable view of quality at lower cost"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "The '5 Whys' technique is mainly used to:",
+            "options": [
+              "Estimate how long a project will take",
+              "Find the root cause of a problem",
+              "Rank tasks by urgency and importance",
+              "Measure each person's productivity"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A fishbone diagram used for root-cause analysis is also known as a:",
+            "options": [
+              "Pareto chart",
+              "Gantt chart",
+              "Ishikawa diagram",
+              "Kanban board"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "On a Kanban board, what is the main purpose of a work-in-progress (WIP) limit?",
+            "options": [
+              "To keep work flowing by capping tasks in progress",
+              "To rank team members by speed",
+              "To track planned holidays across the team",
+              "To set a daily output target for each person on the team"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which is the best definition of productivity for an operations team?",
+            "options": [
+              "Number of people assigned to the work",
+              "Percentage of work delivered error-free",
+              "Output per unit of time or effort",
+              "Total number of hours worked by the team"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Twice the usual number of files arrives unexpectedly this morning. What should you do first?",
+            "options": [
+              "Ask everyone to stay late until it is cleared",
+              "Compare volume with capacity and re-plan",
+              "Start everything at once and hope it all fits",
+              "Send the extra files back to the client unopened"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What should a weekly status report to your manager mainly include?",
+            "options": [
+              "Detailed personal notes about each team member",
+              "A copy of every email sent",
+              "Only the list of tasks the team completed this week",
+              "Progress against plan, key risks and help needed"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "QC keeps finding the same type of error every week. What is the best long-term action?",
+            "options": [
+              "Find the root cause and fix the process or training",
+              "Add one more person to the QC step",
+              "Keep correcting each error as soon as QC finds it",
+              "Remind the team to be more careful"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does the Pareto (80/20) principle suggest for quality problems?",
+            "options": [
+              "Most time should be spent on planning work",
+              "Every cause contributes equally to errors",
+              "Most problems come from a few causes",
+              "Work expands to fill the time available for it"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In a Red-Amber-Green (RAG) status report, Amber usually means:",
+            "options": [
+              "Fully on track with no concerns",
+              "Completed and signed off by the client",
+              "At risk: may miss the target without action",
+              "Already failed and cannot recover"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Before allocating next week's work, what should a team lead check first?",
+            "options": [
+              "Last year's targets for the same month",
+              "Who worked fastest last week, so they get the most work",
+              "The client company's history",
+              "Team availability, skills and the volume due"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "What is a risk register used for?",
+            "options": [
+              "Recording risks, their impact and planned responses",
+              "Listing client contact details",
+              "Logging daily attendance, leave and late arrivals",
+              "Tracking team expenses and invoices"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "The error rate rose in the week after a new tool was rolled out. What is the best first step?",
+            "options": [
+              "Roll the tool back immediately",
+              "Wait for the numbers to settle by themselves",
+              "Review samples to see where and why errors occur",
+              "Retrain the whole team at once on every feature of the tool"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "In a short daily stand-up, each team member usually shares:",
+            "options": [
+              "A detailed timesheet for the previous day",
+              "What they did, what they will do, any blockers",
+              "A history of the client's feedback",
+              "Their personal development goals for the year"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What is the main benefit of using a pre-delivery checklist?",
+            "options": [
+              "It stops common mistakes reaching the client",
+              "It removes the need for training new joiners",
+              "It records attendance for the shift",
+              "It speeds work up by replacing the review step"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Two tasks are due today. One is for a client whose contract has late-delivery penalties. What should you do?",
+            "options": [
+              "Prioritise the penalty task and re-plan the other",
+              "Do whichever task arrived first",
+              "Start with whichever task is easier to build momentum",
+              "Split time evenly between both tasks"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which is NOT a typical KPI for a content production team?",
+            "options": [
+              "Accuracy rate on audited work",
+              "Emails the team lead sends per day",
+              "Items processed per hour",
+              "Turnaround time against target"
+            ],
+            "answer": 1
+          }
+        ],
+        "judgement": [
+          {
+            "q": "A client emails to complain about an error in a delivered file. What is the best first response?",
+            "options": [
+              "Explain that a junior team member made the error",
+              "Forward it to your manager",
+              "Acknowledge it quickly, apologise and give a fix time",
+              "Wait until the investigation is complete before replying"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your manager stops you in the corridor and asks how the project is going. What is the best reply?",
+            "options": [
+              "'All good' without further detail",
+              "A detailed account of every task",
+              "A short summary of status, issues and next steps",
+              "Only the good news, to keep things positive"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "You notice a team member has emailed a confidential client file to their personal email. What should you do?",
+            "options": [
+              "Ask them to delete it and agree to keep it between you",
+              "Ignore it because it is probably a one-off",
+              "Warn them publicly in the team chat",
+              "Stop it, secure the data and report it per policy"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which email subject line is the most useful?",
+            "options": [
+              "Update",
+              "PLEASE READ URGENTLY!!!",
+              "Hi team, a quick note about this week's project",
+              "Project Alpha: files delivered, 2 queries open"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A client asks for a deadline your team cannot realistically meet. What is the best response?",
+            "options": [
+              "Leave the request unanswered until you know more",
+              "Refuse without giving any explanation",
+              "Agree to it and ask the team to try their best",
+              "Explain why and propose a realistic date"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You realise a report you sent to your manager yesterday contains a wrong figure. What should you do?",
+            "options": [
+              "Say the source data was to blame",
+              "Hope that nobody notices the mistake",
+              "Tell your manager now and send a correction",
+              "Fix it quietly in next week's report without comment"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "You are organising a team meeting. Which practice is best?",
+            "options": [
+              "Invite everyone in the department just in case it helps",
+              "Share an agenda and close with actions and owners",
+              "Skip notes to save time",
+              "Let the discussion flow freely without an agenda"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Another team keeps sending inputs late, which delays your team. What is the best first step?",
+            "options": [
+              "Escalate to senior management immediately",
+              "Talk to that team's lead and agree dates",
+              "Complain about that team to your own team",
+              "Wait and say nothing"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A vendor offers you an expensive gift after your team selects their service. What should you do?",
+            "options": [
+              "Accept it because it was offered freely",
+              "Accept it and share it with the whole team",
+              "Decline it or declare it per policy",
+              "Accept it but tell nobody"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member reports harassment by a colleague and asks you to keep it secret. What should you do?",
+            "options": [
+              "Promise to keep it completely secret",
+              "Explain you must act and follow the formal policy",
+              "Treat it as gossip and take no further action at this point",
+              "Tell the whole team so they can be careful"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which status update to your manager is the clearest?",
+            "options": [
+              "Batch 3: 80% done, due Friday; risk: one editor on leave",
+              "Some small delays this week, but overall mostly okay so far",
+              "Batch 3 is in progress as usual",
+              "We are working hard on lots of things"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A client asks for extra work outside the agreed scope but keeps the same deadline. What should you do?",
+            "options": [
+              "Accept it silently and absorb the work",
+              "Refuse outright because it is out of scope",
+              "Clarify the impact and agree priority or a new date",
+              "Tell the team to fit it in somehow, even if it means overtime"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your manager makes a decision you disagree with. What is the most professional response?",
+            "options": [
+              "Follow it but criticise it openly",
+              "Raise your concerns privately, then support it",
+              "Explain to your team why you think the decision is wrong",
+              "Ignore the decision and do it your way"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Someone from another department asks you for individual performance data on your team members. What should you do?",
+            "options": [
+              "Refuse ever to share any team data",
+              "Put it on the shared drive so anyone who needs it can find it",
+              "Send it at once to be helpful",
+              "Check they are authorised before sharing"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "When should you use 'Reply all' on a work email?",
+            "options": [
+              "When everyone on the thread needs your reply",
+              "Always, for transparency",
+              "Never, under any circumstances",
+              "Whenever you want to look responsive"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A client sends an email praising your team's work on a project. What is the best thing to do?",
+            "options": [
+              "Share it with the team and credit those involved",
+              "Forward it to your manager as evidence of your leadership",
+              "Reply to thank the client, and leave it there",
+              "Keep it to yourself"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your team asks you about a rumour of job cuts. You have no information. What should you say?",
+            "options": [
+              "Confirm the rumour so you seem informed",
+              "Refuse to talk about it",
+              "Firmly deny it to calm people",
+              "Say honestly what you know and avoid speculating"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Your team skipped a step and the client had to redo some work. What should your message to the client do?",
+            "options": [
+              "Own the issue and explain the fix and prevention",
+              "Explain in detail which person on the team was at fault",
+              "Offer a discount before you investigate",
+              "Offer a short, general apology"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "When is it right to escalate an issue to your manager?",
+            "options": [
+              "Only after the deadline is missed",
+              "When it is beyond your authority or risks a client",
+              "Every time any small problem appears",
+              "Never, because leads must solve every problem on their own"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is NOT good practice when writing to a client?",
+            "options": [
+              "Using internal jargon and abbreviations",
+              "Confirming agreed dates in writing",
+              "Stating the next steps clearly",
+              "Keeping the message concise"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and describe your best achievement while leading or working in a team.",
+          "cover": [
+            "Your background and current role",
+            "The team situation and goal",
+            "What you personally did",
+            "The result, with numbers if possible"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a brief, structured introduction relevant to team or operations work",
+            "Describes a specific achievement, not general qualities",
+            "Makes clear their own role versus the team's",
+            "Mentions how they worked with or supported others",
+            "States a concrete outcome (e.g. deadline met, accuracy improved, backlog cleared)",
+            "Reflects on what they learned or would repeat"
+          ]
+        },
+        {
+          "q": "One of your strongest team members has suddenly started making many more quality errors over the last two weeks. What would you do?",
+          "cover": [
+            "How you would check the facts first",
+            "How you would talk to the person",
+            "How you would protect the client meanwhile",
+            "How you would follow up"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Checks data first (samples, error types, when it started) rather than assuming",
+            "Holds a private, supportive conversation and asks open questions",
+            "Considers causes such as workload, process or tool change, or personal issues",
+            "Takes short-term steps to protect quality (extra checks, temporary support)",
+            "Agrees a clear plan and timeline with the person",
+            "Follows up and recognises improvement"
+          ]
+        },
+        {
+          "q": "A client tells you that a delivery due on Friday is now needed on Wednesday, two days earlier. What would you do?",
+          "cover": [
+            "What you would clarify with the client",
+            "How you would re-plan the work",
+            "How you would involve the team",
+            "Who you would keep informed"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Clarifies scope and priority: is all of it needed by Wednesday, or only part",
+            "Assesses remaining work against team capacity before committing",
+            "Re-plans: reprioritises other work, redistributes tasks, considers planned overtime",
+            "Protects quality and does not simply skip checks",
+            "Communicates honestly with the client, offering options such as a partial delivery",
+            "Keeps their manager informed and briefs the team clearly"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 2 (harder)",
+      "mcq": {
+        "reasoning": [
+          {
+            "q": "10 people work 8 hours a day at 6 items per hour, but only 75% of their time is productive. What is the team's daily output?",
+            "options": [
+              "360 items",
+              "320 items",
+              "400 items",
+              "480 items"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Weekly volume is 6,000 items. Each person processes 30 items per hour for 36 productive hours a week. How many people are needed?",
+            "options": [
+              "7",
+              "8",
+              "5",
+              "6"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "An audit sample of 250 items found 8 errors. What is the accuracy rate?",
+            "options": [
+              "92.0%",
+              "96.8%",
+              "97.2%",
+              "96.2%"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Shift 1 has 4 people averaging 50 items each per day. Shift 2 has 6 people averaging 40 items each. What is the average per person across both shifts?",
+            "options": [
+              "45",
+              "46",
+              "42",
+              "44"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "The SLA is 98% on time for the month. So far 1,470 of 1,500 items were on time. 500 more items are due this month. How many more can be late while still meeting 98%?",
+            "options": [
+              "30",
+              "10",
+              "40",
+              "20"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Output fell by 20% in March and then rose by 20% in April. How does April output compare with February?",
+            "options": [
+              "4% lower",
+              "2% lower",
+              "4% higher",
+              "The same"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Priya can finish a batch alone in 6 hours. Sam can finish the same batch alone in 3 hours. How long will it take them working together?",
+            "options": [
+              "2 hours",
+              "4.5 hours",
+              "3 hours",
+              "2.5 hours"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A team averaged 20 people over the year and 5 people left during the year. What was the annual attrition rate?",
+            "options": [
+              "25%",
+              "15%",
+              "20%",
+              "5%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Editor P: 250 items, 5 errors. Editor Q: 100 items, 3 errors. Editor R: 400 items, 6 errors. Who has the lowest error rate?",
+            "options": [
+              "Cannot tell without hours worked",
+              "Editor Q",
+              "Editor R",
+              "Editor P"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Task P takes 2 days. Task Q takes 3 days and starts after P. Task R takes 4 days and can run alongside P and Q. Task S takes 1 day and needs Q and R done. Minimum total duration?",
+            "options": [
+              "7 days",
+              "10 days",
+              "6 days",
+              "5 days"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "The normal rate is 20 per hour and overtime is paid at 1.5 times that. 4 people each work 5 overtime hours. What is the overtime cost?",
+            "options": [
+              "500",
+              "400",
+              "800",
+              "600"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "The backlog is 900 items. 300 new items arrive each day and the team clears 400 items per day. How many days until the backlog is cleared?",
+            "options": [
+              "3 days",
+              "7 days",
+              "2.25 days",
+              "9 days"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "If a file fails QC, it is reworked. Some reworked files are delivered late. File Z was delivered late. Which statement must be true?",
+            "options": [
+              "File Z must have been reworked after QC",
+              "Nothing definite follows about File Z",
+              "File Z failed QC",
+              "File Z will be reworked"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The monthly target was 1,250 items and the team delivered 1,100. What percentage of target was achieved?",
+            "options": [
+              "85%",
+              "90%",
+              "88%",
+              "12%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A desk must have 2 people on duty every day, 7 days a week. Each person works 5 days a week. What is the minimum number of people needed?",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "2"
+            ],
+            "answer": 1
+          }
+        ],
+        "people": [
+          {
+            "q": "A high performer began missing deadlines after you gave them extra responsibilities. What is the best step?",
+            "options": [
+              "Remind them that they asked for growth and now need to step up",
+              "Take the new responsibilities back without discussing it",
+              "Note it down to raise at their annual review",
+              "Review their workload and agree what to drop or delegate"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Four weeks after informal feedback, a team member's accuracy has not improved. What is the best next step?",
+            "options": [
+              "Recommend to HR that they are dismissed",
+              "Quietly move their harder work to others",
+              "Agree a documented improvement plan with clear goals and support",
+              "Keep giving informal reminders and wait a few more months for change"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two team members disagree about how a process should work, and it is slowing the team. What is the best approach?",
+            "options": [
+              "Facilitate a joint discussion focused on facts and the shared goal",
+              "Tell them to resolve it between themselves",
+              "Move one of them to another shift",
+              "Make the process decision yourself quickly, without hearing either side"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A keen but inexperienced team member is taking on a task for the first time. Which leadership style fits best?",
+            "options": [
+              "Supporting: mostly encouragement, little instruction",
+              "Avoiding: give the task to someone else",
+              "Delegating: hand it over and step back",
+              "Directing: clear instructions and close follow-up"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Why can the 'praise, criticism, praise' feedback sandwich backfire?",
+            "options": [
+              "Praise should never be part of feedback",
+              "It only works with senior staff",
+              "The key message can get lost or seem insincere",
+              "It takes too long to prepare and deliver properly"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member says a new productivity KPI is unfair to people handling complex files. What is the best response?",
+            "options": [
+              "Insist the KPI stays as it is, since targets are not open to discussion",
+              "Listen, explain the reasoning and review any valid points",
+              "Remove the KPI for that person only",
+              "Refer them to HR for being negative"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Your best editor tells you they feel bored with their work. What is the most effective response?",
+            "options": [
+              "Offer an immediate one-off bonus",
+              "Explore new responsibilities, skills or projects with them",
+              "Increase their volume target so the working day feels more challenging",
+              "Tell them the work is what it is"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A team member complains that a colleague is not pulling their weight. What should you do?",
+            "options": [
+              "Thank them, check the facts objectively and keep it confidential",
+              "Tell them to focus on their own work and leave the managing to you",
+              "Confront the colleague in front of the team",
+              "Ask the team to vote on the colleague's effort"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is the best way to set targets for a new joiner during their first two months?",
+            "options": [
+              "Let them learn only from written guides",
+              "Apply the full team target from week one",
+              "Use stepped targets with regular check-ins and feedback",
+              "Set no targets at all for three months"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A quiet team member did excellent behind-the-scenes work on a difficult delivery. What is the best way to recognise it?",
+            "options": [
+              "Recognise it specifically, in a way they are comfortable with",
+              "Praise them loudly at the all-hands meeting, whatever their preference",
+              "Skip it, since they do not seek attention",
+              "Save praise for work that is more visible"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "One team member works remotely and is less visible than the others. How do you keep things fair?",
+            "options": [
+              "Assume they put in less effort than others",
+              "Give them only simple, low-risk work",
+              "Ask them to send an update every hour so their effort is visible",
+              "Judge on agreed outcomes and keep regular contact"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A team member becomes upset and starts crying during a feedback conversation. What should you do?",
+            "options": [
+              "End the meeting and never raise it again",
+              "Drop the feedback point completely",
+              "Pause, show empathy and offer to continue later",
+              "Carry on calmly so that the feedback is finished as planned"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "You delegated a client report and it came back incomplete. What should you check first?",
+            "options": [
+              "Whether the person lacks commitment",
+              "Whether the task was too easy for them",
+              "Whether you gave clear expectations and a deadline",
+              "Whether the deadline was too generous"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member asks to change their hours to manage childcare. What is the best response?",
+            "options": [
+              "Discuss options against business needs and company policy",
+              "Tell them to sort it out with HR alone",
+              "Refuse politely, because approving it would set a precedent for others",
+              "Approve it at once without checking coverage"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Team morale is low after a month of heavy overtime. What should you do?",
+            "options": [
+              "Organise a party and avoid discussing the issues",
+              "Push harder next month so that the targets are not missed again",
+              "Wait for morale to recover by itself",
+              "Acknowledge the effort, explain what is next and ask for input"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Most of the team is struggling with a new client style guide. What is the most effective way to close the gap?",
+            "options": [
+              "Penalise errors until people learn",
+              "One long lecture covering the whole guide",
+              "Email the full guide and ask everyone to read it by Friday",
+              "Short targeted sessions with practice and feedback"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A senior team member openly questions your decisions in front of the team. What is the best response?",
+            "options": [
+              "Report the behaviour to your manager straight away and let them handle it",
+              "Talk to them privately about the behaviour and its effect",
+              "Ignore it to keep the peace",
+              "Reprimand them in front of the team"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Several team members feel you favour one colleague when giving out the interesting work. What should you do?",
+            "options": [
+              "Deny it and carry on as before",
+              "Review how work is allocated and make the criteria transparent",
+              "Stop giving that colleague any interesting work",
+              "Ask that colleague to keep a lower profile"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is NOT a sign of effective delegation?",
+            "options": [
+              "Check-in points are agreed in advance",
+              "You redo the work yourself afterwards",
+              "The person has authority to match the task",
+              "The outcome and deadline are agreed upfront"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A team member is stuck on a recurring problem. Which is the best coaching question to ask?",
+            "options": [
+              "What options do you see for fixing this?",
+              "Can you just follow my method from now on?",
+              "Don't you think you should try harder?",
+              "Why on earth did you do it that way?"
+            ],
+            "answer": 0
+          }
+        ],
+        "delivery": [
+          {
+            "q": "Task X is due today and takes 1 hour. Task Y is due tomorrow evening but needs 2 full days of work. What is the best plan?",
+            "options": [
+              "Finish Y first, then do X",
+              "Do X today, then start Y first thing tomorrow morning",
+              "Leave Y's timing until tomorrow",
+              "Do X, start Y today and flag Y's risk now"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A sample from a batch fails the agreed acceptable quality level (AQL). What should you do?",
+            "options": [
+              "Reject the whole team's output for the month",
+              "Fix only the errors found in the sample",
+              "Hold the batch, check further, fix and find the cause",
+              "Ship it on time and fix any problems the client reports later"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Volume is forecast to rise 30% next month and there is no budget for hiring. What should you do first?",
+            "options": [
+              "Tell the team to work 30% faster",
+              "Accept the volume and hope it works out",
+              "Model capacity against demand and present options",
+              "Refuse the extra volume from the client"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "This month the team's productivity rose by 15% but accuracy fell by 3 points. What is the best interpretation?",
+            "options": [
+              "The team is improving overall",
+              "The accuracy target should be lowered to match the new pace",
+              "The accuracy data must be wrong",
+              "Speed may be costing quality, so investigate"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which set of categories is commonly used on a fishbone (cause-and-effect) diagram?",
+            "options": [
+              "Red, Amber, Green, Blue",
+              "People, Process, Tools, Materials",
+              "Plan, Do, Check, Act",
+              "Who, What, Where, When"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In the Plan-Do-Check-Act (PDCA) cycle, what happens in the 'Check' step?",
+            "options": [
+              "Measure whether the change achieved the intended result",
+              "Plan the next change to try",
+              "Roll the change out to all teams",
+              "Write up the old process so it can be restored if needed"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Another team's late input will cause your team to breach an SLA in 3 days. What is the best action?",
+            "options": [
+              "Inform the client after the breach",
+              "Wait until day 3 to be completely sure",
+              "Work overtime to absorb the delay without raising it",
+              "Escalate now with the impact and options"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Items keep piling up in the 'Review' column of your team's Kanban board. What does this most likely indicate?",
+            "options": [
+              "The review step is working well",
+              "A bottleneck in review capacity",
+              "Editors are working too slowly",
+              "The backlog has too few items in it"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Average turnaround is 2 days against a 3-day target, but some jobs take 10 days. Which measure gives a better picture?",
+            "options": [
+              "Total number of jobs delivered",
+              "Percentage of jobs delivered within the target",
+              "The average turnaround time, reported daily and weekly",
+              "Turnaround of the fastest jobs only"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Each team member spends about an hour a day copying data between two systems by hand. What is the best approach?",
+            "options": [
+              "Ask the team to copy data faster",
+              "Accept it as part of the job",
+              "Map the steps, find the waste and test a simpler method",
+              "Hire an extra person to do the copying"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Only one team member knows a key client's special process. What is the best way to handle this risk?",
+            "options": [
+              "Document the process and cross-train a backup",
+              "Accept the risk and do nothing",
+              "Ask the person not to take any leave",
+              "Promise the client this person will always do it"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A client sends extra volume for one week only. What is the most appropriate response?",
+            "options": [
+              "Reprioritise, plan overtime and agree TATs with the client",
+              "Let deadlines slip without telling anyone",
+              "Stop QC checks for the week",
+              "Hire permanent staff now so that future spikes are covered too"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You are writing a monthly status report for a senior director. What should it lead with?",
+            "options": [
+              "A detailed log of every task the team completed in the month",
+              "Overall status, key risks and decisions needed",
+              "Technical detail on every issue found",
+              "Only the positive results of the month"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is the best way to reduce the number of errors that end-of-line QC finds?",
+            "options": [
+              "Reduce the size of the QC sample",
+              "Build checks into each step so errors are caught early",
+              "Add more QC staff at the end of the process",
+              "Increase penalties for every error found"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which is a leading indicator that the team may miss next week's deadline?",
+            "options": [
+              "The team's annual attrition rate",
+              "Accuracy scores from last quarter",
+              "The backlog is growing faster than daily output",
+              "The number of client complaints received last month"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Today's work is a mix of complex and simple jobs, and team skills vary. What is the best way to allocate it?",
+            "options": [
+              "Let people pick whichever jobs they prefer",
+              "Give all the complex jobs to your single most experienced person",
+              "Assign jobs randomly so that it is fair",
+              "Match complex jobs to skilled staff and pair others to learn"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A client changes requirements halfway through a project. What should you do?",
+            "options": [
+              "Refuse any change once work has started",
+              "Make the change quietly and keep the original deadline",
+              "Assess the impact, then agree the changes in writing",
+              "Implement the change at once without review"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your daily stand-up now regularly runs for 45 minutes. What is the best fix?",
+            "options": [
+              "Keep it to updates and move problem-solving offline",
+              "Hold it weekly instead of daily",
+              "Cancel stand-ups altogether",
+              "Let it run, since the discussion helps everyone stay aligned"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which is NOT a good reason to increase the QC sample size?",
+            "options": [
+              "The error rate rose last week",
+              "The client changed its style guide",
+              "A new joiner has started on the account",
+              "The team hit its weekly target early"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "An error keeps recurring after retraining. A 5 Whys analysis shows the team's template is outdated. What should you do?",
+            "options": [
+              "Update the template and confirm the errors drop",
+              "Start disciplinary action for the team",
+              "Run the same training again",
+              "Send a reminder email to everyone"
+            ],
+            "answer": 0
+          }
+        ],
+        "judgement": [
+          {
+            "q": "A client calls, angry about a late delivery. The delay was partly caused by their own late input. What is the best approach?",
+            "options": [
+              "Acknowledge the impact and solve it, then discuss inputs",
+              "Promise it will never happen again, with no plan",
+              "Point out first, politely, that their own input arrived late",
+              "Transfer the call to your manager immediately"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your manager asks you to take on a new client next week, but your team is already at full capacity. What should you do?",
+            "options": [
+              "Accept it and let existing SLAs slip a little if needed",
+              "Accept it and push the team harder",
+              "Show the capacity data and discuss trade-offs",
+              "Refuse flatly because the team is busy"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your manager shared pay bands with you in confidence. A team member asks whether they are paid less than a colleague. What do you say?",
+            "options": [
+              "Share the bands because it is only fair",
+              "Tell them pay should not matter to them",
+              "Confirm whether they are paid less",
+              "Say you can't discuss others' pay, but offer to review their concern"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You discover a team member has been inflating their logged productivity. What should you do?",
+            "options": [
+              "Confront them in front of the team",
+              "Verify the facts, then address it under company policy",
+              "Correct their numbers yourself and say nothing",
+              "Ignore it, because their real output is still acceptable overall"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which opening line is best for a status email about a delay?",
+            "options": [
+              "Batch 4 will be one day late; recovery plan below.",
+              "Unfortunately, many challenges arose this week...",
+              "Things are mostly fine apart from some issues.",
+              "Please see the attached file for details."
+            ],
+            "answer": 0
+          },
+          {
+            "q": "The design team often sends files late and says your team's specifications are unclear. What is the best step?",
+            "options": [
+              "Send specs earlier and say nothing about it",
+              "Keep a detailed record of their late deliveries to use if it escalates",
+              "Meet to review the handover and agree clear specs and timings",
+              "Escalate to both managers immediately"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your team made an error in a delivered file that the client has not noticed yet. What should you do?",
+            "options": [
+              "Fix it quietly and include the corrected file in the next delivery",
+              "Wait and see whether they notice",
+              "Fix it only if they complain",
+              "Tell the client proactively and share the fix"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In a meeting you are chairing, a senior attendee keeps dominating the discussion. What should you do?",
+            "options": [
+              "Let them continue because they are senior",
+              "Acknowledge their point and invite others' views",
+              "Cut them off sharply in front of everyone",
+              "End the meeting early"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A client asks you to skip quality checks so that a batch can be delivered faster. What should you do?",
+            "options": [
+              "Explain the risk and offer options, e.g. a partial delivery",
+              "Skip QC this once without telling your manager, and recheck later",
+              "Refuse and offer no alternatives",
+              "Skip QC as the client requested"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your manager asks you to round up error-free figures in a client report to make results look better. What should you do?",
+            "options": [
+              "Report your manager directly to the client",
+              "Do it, but keep a private record of the instruction in case of questions",
+              "Do it because your manager asked",
+              "Decline, explain the risk and offer an accurate framing"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A team member forwards you an aggressive email from a client and asks how to reply. What do you advise?",
+            "options": [
+              "Ignore it until the client has calmed down",
+              "Reply calmly but copy in senior management for protection",
+              "Reply calmly, address the facts and propose next steps",
+              "Match the client's tone so they take you seriously"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two clients both need your team's full capacity on the same day. What is the best approach?",
+            "options": [
+              "Always favour the larger client",
+              "Re-plan to meet both; if impossible, agree priority with your manager",
+              "Serve whichever client asked first",
+              "Split effort evenly between both and accept the risk to both deadlines"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a café you overhear a colleague from another team discussing a client's confidential data. What should you do?",
+            "options": [
+              "Say nothing because it is not your team",
+              "Raise it with them promptly and report it if policy requires",
+              "Contact the client to let them know",
+              "Post a warning in the company group chat"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A client wants a job in 3 days. Your realistic estimate is 5 days. What is the best response?",
+            "options": [
+              "Offer 5 days, or the priority items in 3 days",
+              "Agree to 4 days as a compromise",
+              "Agree to 3 days and hope it works",
+              "Insist on 5 days, explaining that quality would suffer otherwise"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You need a quick decision from your very busy manager. What is the best way to ask?",
+            "options": [
+              "Make the decision yourself, though it is theirs to make",
+              "Send a long email covering all the background",
+              "Wait until their next free calendar slot",
+              "Send a short note with options and your recommendation"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A team member posts complaints about a named client on social media. What should you do?",
+            "options": [
+              "Reply publicly to correct them",
+              "Talk to them privately, explain the policy and ask them to remove it",
+              "Dismiss them immediately",
+              "Ignore it because it is their personal account"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "In a meeting, a peer team lead presents your team's work as their own. What is the best response?",
+            "options": [
+              "Stay silent in the meeting and let your own manager raise it later",
+              "Complain about them to your team",
+              "Accuse them of lying in the meeting",
+              "State the contributions factually, then talk to them privately"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Your team sent the wrong files to a client. In what order should you act?",
+            "options": [
+              "Inform your manager, then wait for their instructions before acting",
+              "Fix it, then decide whether to tell the client",
+              "Contain, inform the client, fix, then find the cause",
+              "Find the cause, then inform the client"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Which is NOT appropriate in an escalation email?",
+            "options": [
+              "Blaming individuals by name for the delay",
+              "Proposing options to resolve the issue",
+              "Stating the business impact and the deadline at risk",
+              "Saying clearly what decision is needed"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your manager asks your team to take on an extra report this week, but the team is already fully booked. What should you do?",
+            "options": [
+              "Say yes and then miss other deadlines",
+              "Say no without giving a reason",
+              "Explain current priorities and ask which to drop",
+              "Assign it to the least busy person without checking capacity"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and describe the hardest people problem you have handled at work.",
+          "cover": [
+            "Your background and current role",
+            "The people problem and why it was hard",
+            "The steps you took",
+            "The outcome and what you learned"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a concise introduction relevant to leading or working in teams",
+            "Describes a genuine, specific people problem (conflict, underperformance, morale, etc.)",
+            "Shows they gathered facts and listened to those involved",
+            "Explains concrete actions taken, balancing empathy with standards",
+            "States the outcome honestly, including if it was only partly successful",
+            "Reflects on what they learned and would do differently"
+          ]
+        },
+        {
+          "q": "Two of your most senior team members are in open conflict. They avoid working together and the team's output is starting to suffer. How would you handle it?",
+          "cover": [
+            "How you would understand the conflict",
+            "How you would bring them together",
+            "How you would protect delivery meanwhile",
+            "How you would follow up"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Meets each person separately first to understand their view",
+            "Focuses on behaviour, work impact and shared goals, not personalities",
+            "Facilitates a joint conversation to agree working norms and responsibilities",
+            "Protects delivery in the short term (clear task ownership, handovers)",
+            "Sets clear expectations and is prepared to escalate or use formal steps if it continues",
+            "Follows up regularly and watches the impact on the rest of the team"
+          ]
+        },
+        {
+          "q": "Your team missed the client's monthly SLA, and you now have to tell your manager. How would you prepare for and handle that conversation?",
+          "cover": [
+            "When and how you would tell your manager",
+            "What facts you would bring",
+            "The recovery plan you would propose",
+            "How you would handle the client side"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Tells the manager promptly and directly, without waiting for the monthly report",
+            "Brings clear facts: by how much the SLA was missed, which items, and the impact",
+            "Explains the root cause honestly, owning the team's part without blaming",
+            "Proposes corrective and preventive actions with owners and dates",
+            "Suggests how and when to communicate with the client",
+            "Agrees follow-up checkpoints with the manager"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Level 3 (hardest)",
+      "mcq": {
+        "reasoning": [
+          {
+            "q": "Daily demand is 2,520 items. Each person handles 45 items per hour for 7 productive hours. Expected absence is 10% of rostered staff. How many people must be rostered?",
+            "options": [
+              "10",
+              "9",
+              "8",
+              "11"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The monthly SLA is 95%. After 15 days, 1,656 of 1,800 items met it. Another 1,800 items are expected. What share of the remaining items must meet the SLA to finish at 95%?",
+            "options": [
+              "95%",
+              "100%",
+              "97%",
+              "98%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Client X: 600 items at 98% accuracy. Client Y: 400 items at 93% accuracy. What is the overall accuracy across both clients?",
+            "options": [
+              "96%",
+              "95%",
+              "95.5%",
+              "96.5%"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Experienced staff produce 50 items a day; new joiners produce 60% of that. The team has 8 experienced staff and 4 new joiners. What is the daily output?",
+            "options": [
+              "520",
+              "480",
+              "600",
+              "540"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "2,000 items a week, 4% have errors. Errors caught internally take 30 min to fix; the 10% of errors that reach the client take 3 times as long. Total weekly rework hours?",
+            "options": [
+              "52",
+              "48",
+              "40",
+              "44"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "The team's error rate fell from 5% to 4%. Which description is correct?",
+            "options": [
+              "A fall of 20 percentage points",
+              "A fall of 1%, or 1 percentage point",
+              "A fall of 25%, or 1 percentage point",
+              "A fall of 1 percentage point, or 20%"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "3 editors must complete 5 jobs of 4, 3, 3, 2 and 2 hours. Each job is done by one editor and cannot be split. What is the minimum time to finish all jobs?",
+            "options": [
+              "6 hours",
+              "4 hours",
+              "4 hours 40 minutes",
+              "5 hours"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Weekly volume was 800, then 880, then 968. If it keeps growing at the same rate, what will next week's volume be, approximately?",
+            "options": [
+              "1,065",
+              "1,100",
+              "1,048",
+              "1,056"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Every urgent job goes to the North team or the South team. The North team takes no jobs over 100 pages. Job K is urgent and has 150 pages. Which must be true?",
+            "options": [
+              "Job K is not really urgent",
+              "Job K goes to the South team",
+              "Job K goes to the North team",
+              "Job K is split between both teams"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A temp costs 25 per hour but works at 60% of a staff member's speed. Staff overtime costs 36 per hour at full speed. Which is cheaper per unit of output?",
+            "options": [
+              "They cost the same per unit of output",
+              "Overtime: about 36 vs 42 per full-speed hour",
+              "Temp: 25 vs 36 per hour",
+              "Temp: about 15 vs 36 per full-speed hour of work"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "On average 120 items are in progress and the team completes 40 items a day. Using Little's Law, how long does an item spend in progress on average?",
+            "options": [
+              "0.33 days",
+              "4 days",
+              "3 days",
+              "80 days"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Asha scored 98% accuracy on 500 items. Ben scored 99% accuracy on 100 items. Which statement is best supported?",
+            "options": [
+              "Asha and Ben made exactly the same number of errors overall",
+              "Asha made fewer errors in total than Ben",
+              "Ben's score is less reliable due to the small sample",
+              "Ben is clearly the more accurate editor"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "The target is 40 items per productive hour. An editor completed 300 items in an 8-hour shift that included a 1-hour meeting (excluded from productive time). Performance vs target?",
+            "options": [
+              "About 114%",
+              "About 94%",
+              "About 107%",
+              "About 100%"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Each item needs 10 min of editing, then 4 min of QC by a separate checker. There are 6 editors and 2 checkers, each working 7 hours. Maximum items fully completed per day?",
+            "options": [
+              "210",
+              "252",
+              "231",
+              "180"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "60% of items are simple and 40% are complex. Simple items are 99% accurate and overall accuracy is 97%. What is the accuracy on complex items?",
+            "options": [
+              "93%",
+              "95%",
+              "96%",
+              "94%"
+            ],
+            "answer": 3
+          }
+        ],
+        "people": [
+          {
+            "q": "Your most respected team member is resisting a process change and others are following their lead. What is the best step?",
+            "options": [
+              "Delay the change until they agree with it",
+              "Announce firmly to the whole team that the change is final and not up for debate",
+              "Meet privately, understand the objections and involve them in the rollout",
+              "Leave them out of the rollout planning"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "At the end of an improvement plan, a team member's output has improved but accuracy is still below the agreed standard. What should you do?",
+            "options": [
+              "Move straight to dismissal",
+              "Start a brand-new plan from scratch",
+              "Assess against the agreed criteria and decide the next step with HR",
+              "Close the plan successfully, because the effort and progress are clear"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A team member tells you about a health condition affecting their work and asks you to keep it private. What is the best response?",
+            "options": [
+              "Inform HR in full at once without asking them",
+              "Respect their privacy, explore adjustments and point them to support",
+              "Quietly lower their targets without discussing it, to reduce pressure",
+              "Treat it as an ordinary performance issue"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Two strong team members both want the single place on a leadership course. What is the best approach?",
+            "options": [
+              "Choose on clear criteria, explain why and plan the other's development",
+              "Split the place so each attends half",
+              "Let the two of them decide between themselves",
+              "Choose whoever has served longer"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "An experienced, normally independent team member has lost confidence after a major process overhaul. Which style fits best for now?",
+            "options": [
+              "More guidance and support until confidence returns",
+              "Encouragement only, since they already know how to do the work",
+              "Full delegation, because they are experienced",
+              "Move them off that work for good"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A team member tells you in a one-on-one that you micromanage them. What is the best response?",
+            "options": [
+              "Ask others in the team whether it is true",
+              "Thank them, then carry on as before",
+              "Explain why close checking is necessary for quality in this team",
+              "Thank them, ask for examples and agree a change to try"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You learn that a well-liked senior member has been bullying a new joiner. What should you do?",
+            "options": [
+              "Have a quiet word with the senior member and see whether it stops",
+              "Wait until a formal complaint is made",
+              "Act promptly: hear both sides, document it and follow policy",
+              "Move the new joiner to another shift"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Attrition in your team is rising and exit interviews mention 'no growth'. What is the most effective response?",
+            "options": [
+              "Build visible development paths: skills matrix, rotations, criteria",
+              "Raise salaries across the whole team",
+              "Hire extra people to cover future leavers",
+              "Ask HR to change the exit interview questions"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You delegated a client relationship to a senior team member, but the client keeps emailing you directly. What should you do?",
+            "options": [
+              "Keep answering the client yourself, then brief the team member afterwards",
+              "Forward each email to them without comment",
+              "Reintroduce them as owner and politely redirect the client",
+              "Take the relationship back yourself"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A remote team member delivers good work but skips team calls, and others resent it. What is the best step?",
+            "options": [
+              "Ignore it because the output is good",
+              "Discuss expectations privately, learn the reasons and agree norms",
+              "Require cameras on for everyone at all times",
+              "Raise the issue openly during the next team call so everyone hears the same"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You must choose a deputy who will mainly coordinate people. One candidate is the best technical expert but a weak communicator; the other is a solid all-rounder. Best choice?",
+            "options": [
+              "Rotate both of them monthly as deputy and decide after six months",
+              "The expert, as a reward for skill",
+              "Delay choosing to avoid upsetting either",
+              "The all-rounder; develop the expert on a specialist path"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "An older, more experienced team member ignores your guidance since you became lead. What is the best approach?",
+            "options": [
+              "Recognise their expertise and clarify roles and expectations directly",
+              "Stop giving them guidance to avoid friction",
+              "Escalate to your manager straight away",
+              "Assert your authority in front of the team"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your team does repetitive work, engagement is dropping and pay cannot change. What is most likely to help?",
+            "options": [
+              "A monthly leaderboard that publicly names the bottom performers",
+              "Promising raises you cannot confirm",
+              "Stricter monitoring of everyone's activity",
+              "More autonomy and variety: rotations and a say in methods"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A team member's performance drops and they tell you about a family crisis. A critical deadline is next week. What should you do?",
+            "options": [
+              "Show support, agree temporary adjustments and re-plan the work",
+              "Reassign all their work without asking them",
+              "Keep expectations unchanged so that it stays fair to the rest of the team",
+              "Grant open-ended leave without any planning"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "You inherit a team. One member says your predecessor verbally promised them a promotion. What is the best response?",
+            "options": [
+              "Avoid the topic until they raise it again",
+              "Tell them past promises no longer count",
+              "Acknowledge it, check the facts and be honest about the process",
+              "Honour the promise immediately to protect trust in the leadership role"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Two team members are in conflict and one asks you to move the other. You find that both share the blame. What is the best step?",
+            "options": [
+              "Move the person who complained less",
+              "Mediate: agree expected behaviours with both and follow up",
+              "Grant the move to end it quickly",
+              "Give both formal warnings straight away"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Your highest performer is often rude to peers and team morale is suffering. What should you do?",
+            "options": [
+              "Tolerate it for now, because their results carry the team's targets",
+              "Address the behaviour as firmly as you would poor output",
+              "Lighten their workload to calm them down",
+              "Ask peers to avoid working with them"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A capable team member asks how to answer a tricky client email. You know the answer and there is no time pressure. What is best?",
+            "options": [
+              "Write the email for them",
+              "Give them the answer, since you know it and it saves everyone time",
+              "Tell them to work it out alone",
+              "Ask how they would approach it, then refine it together"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Which is NOT a good reason to give a team member a stretch assignment?",
+            "options": [
+              "To develop a backup for a key process",
+              "To keep an ambitious person engaged",
+              "To build skills they will need for a future role",
+              "To hand off a task you don't want to do"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two team members produced similar volumes, but one handled far more complex files. When rating them, you should:",
+            "options": [
+              "Rate them the same, since their volumes are almost identical",
+              "Factor in complexity using agreed, consistent criteria",
+              "Rate by who you feel tried harder",
+              "Rate by length of service to avoid disputes"
+            ],
+            "answer": 1
+          }
+        ],
+        "delivery": [
+          {
+            "q": "Your team runs at 100% utilisation and turnaround time keeps rising. What is the best explanation?",
+            "options": [
+              "With no slack, queues grow sharply as utilisation nears 100%",
+              "Turnaround is unrelated to utilisation",
+              "Utilisation is still too low",
+              "The team is not working hard enough to keep up with incoming demand"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A client wants faster turnaround and higher accuracy at once, with no extra staff. What is the best approach?",
+            "options": [
+              "Move to 100% QC checks on every item",
+              "Push for speed now and fix quality later",
+              "Analyse error causes and waste, then agree trade-offs with the client",
+              "Promise both without changing anything"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your 5% QC sample shows a 1% error rate, but the client finds 3% errors after delivery. What is the most likely issue?",
+            "options": [
+              "A 2-point gap is normal random variation and needs no follow-up action",
+              "The client is miscounting the errors",
+              "Sampling isn't representative or QC criteria differ from the client's",
+              "The team gets worse after QC is done"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A 5 Whys analysis ends with 'the editor was careless'. What is the main problem with this conclusion?",
+            "options": [
+              "Five whys must always have exactly five steps",
+              "Carelessness is a valid root cause, so the analysis is complete",
+              "The analysis should start with the client",
+              "It stops at a person instead of a process cause"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Two overdue jobs, one team. Job X needs 2 days, penalty 1,000 per day late. Job Y needs 5 days, penalty 1,500 per day late. Both are already late. Which order is best?",
+            "options": [
+              "Y first; its daily penalty is higher",
+              "X first; the total penalty is lower",
+              "Both in parallel at half speed each",
+              "Either order; the penalties are equal"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A client says volume will triple for two weeks starting in five days. What should you agree with the client first?",
+            "options": [
+              "That all items keep the normal TAT",
+              "That QC will be suspended for two weeks",
+              "Which items are priority and what TAT applies to each",
+              "A discount for the high-volume period"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "After you set an items-per-hour target, some staff start splitting jobs into tiny items to look productive. What is the best response?",
+            "options": [
+              "Raise the items-per-hour target so splitting no longer helps",
+              "Start disciplinary action for everyone",
+              "Balance the KPI with quality and outcome measures",
+              "Remove all KPIs from the team"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Risk 1: 10% chance, impact 50,000. Risk 2: 50% chance, impact 8,000. Which has the higher expected exposure?",
+            "options": [
+              "Risk 2, because it is five times likelier",
+              "Risk 1: 5,000 vs 4,000",
+              "Both are equal at 5,000",
+              "Risk 2: 4,000 vs Risk 1's 500"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A new process cut TAT by 30% in a pilot, but after full rollout the gains faded within a month. What is the best action to prevent this?",
+            "options": [
+              "Set a higher TAT target for the team",
+              "Standardise, train and monitor with regular control checks",
+              "Drop the new process and go back to the old one",
+              "Run a second, longer pilot with the same team before deciding"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You are about 70% sure a delivery will slip by one day. You meet the client tomorrow. What is the best action?",
+            "options": [
+              "Tell the client the delivery will definitely be late",
+              "Say nothing and plan extra overtime",
+              "Wait until you are certain, so that you don't raise a false alarm",
+              "Flag the risk now, with your confidence level and mitigation"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Your team starts many jobs but finishes few, and lead times are long. What is the best change?",
+            "options": [
+              "Measure hours worked instead of jobs done",
+              "Start even more jobs in parallel",
+              "Add another column to the Kanban board",
+              "Set WIP limits and finish jobs before starting new ones"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You have 400 error records across 12 categories and must decide where to focus improvement first. Which tool is best?",
+            "options": [
+              "Gantt chart",
+              "Fishbone diagram",
+              "RACI matrix",
+              "Pareto chart"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Weekly reports show every KPI green, yet the client is frustrated. What is the best next step?",
+            "options": [
+              "Check whether the KPIs measure what the client values",
+              "Add several more KPIs to the report",
+              "Send the client the KPI report to show performance is on target",
+              "Ignore it, since the data shows all is fine"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "In a RACI chart, who should be the 'A' (Accountable) for a task?",
+            "options": [
+              "The client, in every case",
+              "Everyone on the team who does part of the work",
+              "Anyone who is consulted for input",
+              "One person who owns the final outcome"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You are starting work for a new, high-stakes client. What is the best QC sampling approach?",
+            "options": [
+              "Use a fixed 5% sample from day one",
+              "Start with heavy sampling, then reduce as accuracy proves stable",
+              "Check 100% of items permanently",
+              "Sample only the work of experienced staff"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "QC is the bottleneck in your process. What will adding two more editors most likely do?",
+            "options": [
+              "Improve overall accuracy",
+              "Grow the QC queue without raising output",
+              "Raise output roughly in proportion to the extra headcount",
+              "Shrink the QC queue"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Rush jobs keep jumping the queue and standard jobs are now breaching their SLA. What is the best fix?",
+            "options": [
+              "Reserve set capacity for rush jobs and cap their share",
+              "Ask the client to stop sending rush jobs until the backlog clears",
+              "Process everything strictly first-in, first-out",
+              "Treat every job as a rush job"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Overall accuracy is 98% against a 97% target, but one client's accuracy is 90%. What is the best action?",
+            "options": [
+              "Segment results by client and act on the outlier",
+              "Retrain the entire team",
+              "Recommend dropping that client",
+              "Report the overall 98%, since it beats the agreed 97% target"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which is NOT a sound reason to delay a delivery?",
+            "options": [
+              "A critical defect was found in final QC",
+              "Input files were corrupt and replacements are pending",
+              "The team would rather finish another client's work first",
+              "The client changed requirements and agreed a new date"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Your estimates have historically run about 20% over. A new job is estimated at 10 days with a fixed deadline. What is the best approach?",
+            "options": [
+              "Plan in a buffer based on past variance and track progress early",
+              "Double the estimate to be safe",
+              "Avoid committing to any date",
+              "Commit to exactly 10 days and ask the team to work faster if needed"
+            ],
+            "answer": 0
+          }
+        ],
+        "judgement": [
+          {
+            "q": "A client escalates a complaint to your director, but the error came from the client's own wrong instructions. What is the best response?",
+            "options": [
+              "Accept the blame to keep the peace",
+              "Leave the director to handle it alone",
+              "Share the facts and timeline, propose a fix and avoid blame",
+              "Forward the full email trail to your director to show the client was wrong"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A client accidentally emails you a competitor's pricing sheet. What should you do?",
+            "options": [
+              "Don't use it; tell the sender and delete it per policy",
+              "Forward it to your sales team",
+              "Use it to sharpen your own pricing",
+              "Keep it in a private folder in case it becomes useful later"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A long-standing client keeps asking one of your team members directly for small favours outside the contract. What is the best step?",
+            "options": [
+              "Let the team member help to keep the client happy",
+              "Tell the team member to ignore the client",
+              "Bill the client at once without discussion",
+              "Clarify scope with the client and route requests through you"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "You learn your team missed a monthly SLA. How should you tell your manager?",
+            "options": [
+              "In an email at the end of the day, without context",
+              "Promptly by call or in person, then follow up in writing with a plan",
+              "Only once you have a complete fix ready, so you bring a solution not a problem",
+              "In the monthly report when it is due"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Your team can hit its bonus target only if you count items finished after the agreed cut-off time. What should you do?",
+            "options": [
+              "Count them, since they were nearly on time",
+              "Report accurately using the agreed cut-off",
+              "Let the team vote on whether to count them",
+              "Count them, but add a private note explaining the exception"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "A senior director outside your reporting line asks your team for urgent work, bypassing your manager. What is the best response?",
+            "options": [
+              "Refuse until your manager approves it",
+              "Do it quietly so your manager isn't worried",
+              "Do it immediately because they are senior",
+              "Clarify urgency and impact, and loop in your manager before committing"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A client demands a date you know is unrealistic and threatens to move the work elsewhere. What should you do?",
+            "options": [
+              "Hold a realistic date and offer phased delivery or other options",
+              "Agree to their date verbally, but avoid confirming anything in writing",
+              "Commit to their date to keep the business",
+              "Pass the client to the sales team"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Your team's error has caused a client a financial loss. How should you communicate?",
+            "options": [
+              "Play down the issue to reduce exposure",
+              "Avoid all contact with the client until it blows over",
+              "Promise immediately in writing to cover all of their costs and losses",
+              "Own it, explain cause and fixes, and involve your manager"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "A peer lead keeps missing handovers to your team. Your manager asks how things are going. What should you say?",
+            "options": [
+              "Say everything is fine to protect your peer",
+              "Criticise the peer's overall competence",
+              "Ask your manager to move the peer to another role",
+              "Give the factual impact and the steps you've taken with the peer"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "In a client meeting, your manager states the delivery date as Tuesday; the agreed date is Thursday. What should you do?",
+            "options": [
+              "Politely clarify the correct date during the meeting",
+              "Say nothing in the meeting and send the client a correction next week",
+              "Correct them firmly to show your expertise",
+              "Wait for the client to notice the mismatch"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "A team member asks you why a colleague was let go last week. What is the best response?",
+            "options": [
+              "Say it was performance-related",
+              "Respect the colleague's privacy and share only what is appropriate",
+              "Explain the full reasons openly so that rumours don't spread in the team",
+              "Tell them to ask the former colleague"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Which client update about a delay is best?",
+            "options": [
+              "Now due Thursday (input files were late); 60% done; daily updates until then",
+              "We are facing unforeseen challenges that are impacting our delivery timelines",
+              "Because your files arrived late, we are unable to meet Tuesday's date",
+              "Sorry, we are delayed due to some issues; we will update you soon"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Two internal teams each say a client request belongs to the other team, and the client is waiting. What is the best step?",
+            "options": [
+              "Wait until ownership is formally decided",
+              "Resolve the client's need first, then agree ownership",
+              "Escalate to both department heads and act once they decide",
+              "Leave it to the other team since they are closer"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You realise your own planning error means the team must work this weekend. What should you do?",
+            "options": [
+              "Do all the extra work yourself and tell no one",
+              "Blame the client's inaccurate forecast",
+              "Own it with the team and manager, and work to reduce the impact",
+              "Ask for volunteers without explaining why"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A close friend applies for a vacancy in your team. What is the best action?",
+            "options": [
+              "Reject them to avoid any perception of bias",
+              "Hire them because you know they are good",
+              "Declare the relationship and step back from the decision",
+              "Interview them just like any other candidate, using the same questions"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "During a call, someone from the client's side is rude to one of your team members. What is the best response?",
+            "options": [
+              "Respond to the client in the same tone",
+              "Support your colleague and raise it professionally with the client",
+              "Stop all work on the account",
+              "Ask your team member to let it go, since the client is paying for the work"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "You find a tool bug that has inflated your team's productivity figures for months. What should you do?",
+            "options": [
+              "Keep quiet, since targets were met anyway",
+              "Tell only your own team about it",
+              "Report it, correct the figures and explain the impact",
+              "Fix the bug going forward and leave past figures as they are"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "A client asks your team to send their files to a contact's personal email address. What should you do?",
+            "options": [
+              "Decline and offer the approved secure channel",
+              "Ignore the request completely",
+              "Send them, but protect the files with a password you choose",
+              "Send them, since the client asked"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "Which is NOT advisable when giving a client bad news?",
+            "options": [
+              "Stating the impact plainly",
+              "Giving a time for the next update",
+              "Offering options and clear next steps for the client",
+              "Waiting until every detail is confirmed"
+            ],
+            "answer": 3
+          },
+          {
+            "q": "Your manager asks your view on a peer's promotion. You have genuine concerns. What should you do?",
+            "options": [
+              "Pass on rumours you have heard",
+              "Mention only positives out of loyalty",
+              "Give specific, balanced, evidence-based feedback",
+              "Decline to give any view at all"
+            ],
+            "answer": 2
+          }
+        ]
+      },
+      "video": [
+        {
+          "q": "Please introduce yourself and describe a leadership mistake you made and what you learned from it.",
+          "cover": [
+            "Your background and current role",
+            "The mistake and its impact",
+            "How you handled it at the time",
+            "What you changed afterwards"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Gives a concise, relevant introduction",
+            "Describes a real, specific mistake with genuine impact, not a disguised strength",
+            "Takes clear ownership without blaming others",
+            "Explains how they fixed or limited the damage and who they informed",
+            "Shows a concrete, lasting change in their approach",
+            "Demonstrates self-awareness and honesty"
+          ]
+        },
+        {
+          "q": "Two weeks before a major client delivery, two senior team members fall out badly and one threatens to resign. That same day the client moves the deadline two days earlier. What do you do in the first 48 hours?",
+          "cover": [
+            "How you would prioritise the two problems",
+            "How you would handle the two senior members",
+            "How you would respond to the new deadline",
+            "Who you would inform and when"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Recognises both issues are linked and urgent; sets a clear order of actions",
+            "Talks privately with each senior member, especially the one threatening to resign, and listens",
+            "Separates the conflict from delivery: clear ownership and handovers so work continues",
+            "Clarifies with the client what is truly needed earlier and offers options such as phased delivery",
+            "Re-plans capacity, reduces single-person dependency and protects quality",
+            "Informs their manager early, involves HR if needed, and sets follow-up points"
+          ]
+        },
+        {
+          "q": "You discover that a reporting error by your team means a contractual SLA was actually missed last month. Your manager has already told the client that all SLAs were met. How do you handle this?",
+          "cover": [
+            "How you would verify the error",
+            "How you would tell your manager",
+            "How the client should be told",
+            "How you would stop it happening again"
+          ],
+          "seconds": 120,
+          "expectedPoints": [
+            "Quickly verifies the facts and the size of the error before acting",
+            "Tells their manager immediately and privately, owning the team's mistake",
+            "Insists, tactfully, that the client is told the truth and proposes how to do it",
+            "Prepares corrected figures, impact (e.g. service credits) and a remediation plan",
+            "Fixes the reporting process with checks or reconciliation to prevent repeats",
+            "Does not hide or delay the issue, even under pressure"
+          ]
+        }
+      ]
+    }
+  ]
+}
